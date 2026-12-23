@@ -1,0 +1,11 @@
+0|Bóp thử con vịt nhà tắm|-|14|8|0.05
+0|xem ra nước gì!|-|14|8|0.36
+1|Ra cặn đen thì bên trong nhiều khả năng đã mốc.|-|10|0|0.36
+2|Lý do là cái lỗ dưới bụng:|-|10|0|0.12
+2|nước vào được, mà không khô ra được.|-|10|3|0.36
+3|Nên chọn loại kín, không lỗ.|-|10|0|0.12
+3|Hoặc cốc xếp, lau khô được.|-|10|3|0.36
+4|Tắm xong vớt ra giỏ lưới cho ráo.|-|10|0|0.12
+4|Đừng ngâm trong chậu.|-|10|3|0.36
+5|Không mua thì hai cái cốc nhựa, đổ nước cũng vui y như vậy.|Không mua thì 2 cái cốc nhựa, đổ nước cũng vui y như vậy.|10|0|0.36
+6|Bóp thử vịt nhà bạn, rồi kể mình nghe nhé!|-|8|6|0.9

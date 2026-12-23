@@ -1,0 +1,11 @@
+0|Đi lớp ba ngày,|Đi lớp 3 ngày,|14|8|0.05
+0|nghỉ ốm hai ngày. Quen chưa?|nghỉ ốm 2 ngày. Quen chưa?|14|8|0.36
+1|Việc nên làm đều nhất: về đến nhà là rửa tay, thay đồ.|-|10|0|0.36
+2|Dán lên tủ lạnh một tờ giấy:|-|10|0|0.12
+2|cân nặng của con, dị ứng gì,|-|10|3|0.12
+2|số bác sĩ, số người đón hộ.|-|10|0|0.36
+3|Con sốt thì ghi giờ và nhiệt độ. Đi khám, bác sĩ hỏi là có ngay.|-|10|0|0.36
+4|Khó thở, li bì, co giật, không uống được nước:|-|10|0|0.12
+4|đi cấp cứu ngay, đừng hỏi trên mạng.|-|10|3|0.36
+5|Thuốc men thì hỏi bác sĩ. Kênh mình không tư vấn thuốc.|-|10|0|0.36
+6|Lưu lại, và viết tờ giấy đó ngay tối nay nhé!|-|8|6|0.9

@@ -1,0 +1,11 @@
+0|Bỏ hết đồ chơi, chỉ giữ một món:|Bỏ hết đồ chơi, chỉ giữ 1 món:|14|8|0.05
+0|món này!|-|14|8|0.36
+1|Khối xếp hình cỡ lớn.|-|10|0|0.36
+2|Vì hôm nay nó là tháp,|-|10|0|0.12
+2|mai là nhà,|-|10|3|0.12
+2|mốt là bánh sinh nhật.|-|10|0|0.36
+3|Dưới ba tuổi phải là cỡ lớn, không có mảnh nhỏ nuốt được.|Dưới 3 tuổi phải là cỡ lớn, không có mảnh nhỏ nuốt được.|10|0|0.36
+4|Thử xem con có tự tháo ra được không.|-|10|0|0.12
+4|Chặt quá thì con bực, lỏng quá thì đổ.|-|10|3|0.36
+5|Trên hộp, tìm dấu hợp quy CR và tuổi khuyến nghị.|-|10|0|0.36
+6|Con bạn đang mê món đồ chơi nào nhất?|-|8|6|0.9

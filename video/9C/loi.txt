@@ -1,0 +1,11 @@
+0|Dốc ngược bình nước của con,|-|14|8|0.05
+0|xem có rỉ không!|-|14|8|0.36
+1|Rồi mở ống hút ra ngửi thử.|-|10|0|0.12
+1|Không cọ được ống hút thì vài tuần là có mùi.|-|10|3|0.36
+2|Nên xem bình tháo ra được mấy bộ phận, có cọ hết được không.|-|10|0|0.36
+3|Đóng nắp, dốc ngược một phút trên khăn giấy.|-|10|0|0.12
+3|Bài thử này làm ngay lúc nhận hàng.|-|10|3|0.36
+4|Đổ đầy nước rồi cầm thử,|-|10|0|0.12
+4|nặng quá thì con không tự mang được.|-|10|3|0.36
+5|Đừng cho đồ nóng vào, nếu nhà sản xuất không ghi là được.|-|10|0|0.36
+6|Bình của con bạn có rỉ không?|-|8|6|0.9

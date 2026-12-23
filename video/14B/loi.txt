@@ -1,0 +1,10 @@
+0|Bíp!|-|14|8|0.05
+0|Quả chuối này năm nghìn, cô ơi!|Quả chuối này 5 nghìn, cô ơi!|14|8|0.36
+1|Lấy vài hộp rỗng, vài quả chuối xếp lên ghế.|-|10|0|0.12
+1|Siêu thị mở cửa!|-|10|3|0.36
+2|Vẽ danh sách ba món bằng hình,|Vẽ danh sách 3 món bằng hình,|10|0|0.12
+2|con cầm giỏ đi tìm cho đủ.|-|10|3|0.36
+3|Con làm người bán, bố làm khách khó tính.|-|10|0|0.36
+4|Con tập chào, tập hỏi, tập cảm ơn, mà chẳng cần nhắc.|-|10|0|0.36
+5|Một, hai, ba món. Đếm tự nhiên trong lúc chơi.|1, 2, 3 món. Đếm tự nhiên trong lúc chơi.|10|0|0.36
+6|Đóng cửa hàng là lúc dọn đồ. Khéo chưa?|-|8|6|0.9

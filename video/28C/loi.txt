@@ -1,0 +1,10 @@
+0|Nửa đêm,|-|14|8|0.05
+0|bới tung vali tìm một cái bỉm!|bới tung vali tìm 1 cái bỉm!|14|8|0.36
+1|Để khỏi gặp cảnh đó, chia đồ của con thành ba túi.|Để khỏi gặp cảnh đó, chia đồ của con thành 3 túi.|10|0|0.36
+2|Túi đêm: bỉm, khăn, một bộ ngủ. Để ngay đầu giường.|Túi đêm: bỉm, khăn, 1 bộ ngủ. Để ngay đầu giường.|10|0|0.36
+3|Túi ăn: thìa, yếm, cốc.|-|10|0|0.12
+3|Túi ngày: mỗi ngày một bộ, cuộn sẵn.|Túi ngày: mỗi ngày 1 bộ, cuộn sẵn.|10|3|0.36
+4|Chọn túi có mặt lưới hoặc trong, nhìn là biết bên trong có gì.|-|10|0|0.12
+4|Khóa kéo phải trơn.|-|10|3|0.36
+5|Có sẵn túi vải thì buộc ruy băng ba màu cũng xong. Chưa cần mua!|Có sẵn túi vải thì buộc ruy băng 3 màu cũng xong. Chưa cần mua!|10|0|0.36
+6|Bạn hay quên món gì nhất khi đi xa?|-|8|6|0.9

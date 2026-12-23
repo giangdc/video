@@ -1,0 +1,14 @@
+0|Đồ cho con:|-|14|8|0.05
+0|món nào đáng tiền, món nào phí?|-|14|8|0.36
+1|Món đáng tiền có ba điểm chung.|Món đáng tiền có 3 điểm chung.|10|0|0.12
+1|Con tự dùng được.|-|10|3|0.36
+2|Dễ rửa.|-|10|0|0.12
+2|Và tuần nào cũng đụng tới.|-|10|3|0.36
+3|Món dễ phí: mua vì đẹp,|-|10|0|0.12
+3|mua vì giảm giá,|-|10|3|0.12
+3|mua vì con nhà khác có.|-|10|0|0.36
+4|Ngân sách ít thì mua đồ an toàn trước,|-|10|0|0.12
+4|đồ chơi sau,|-|10|3|0.12
+4|đồ đẹp cuối cùng.|-|10|0|0.36
+5|Trước khi mua, chờ ba ngày. Vẫn thấy cần thì hẵng mua.|Trước khi mua, chờ 3 ngày. Vẫn thấy cần thì hẵng mua.|10|0|0.36
+6|Món nào làm bạn tiếc tiền nhất? Kể để cả nhà tránh nhé!|-|8|6|0.9

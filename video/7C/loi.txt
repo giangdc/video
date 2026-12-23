@@ -1,0 +1,13 @@
+0|Bò quanh nhà năm phút,|Bò quanh nhà 5 phút,|14|8|0.05
+0|bạn sẽ hết hồn!|-|14|8|0.36
+1|Nhìn từ tầm mắt con, nhà mình khác hẳn.|-|10|0|0.36
+2|Tủ bồn rửa có nước thông cống.|-|10|0|0.12
+2|Ngăn kéo có kéo.|-|10|3|0.12
+2|Cửa thì kẹp tay.|-|10|0|0.36
+3|Việc đầu tiên không tốn tiền:|-|10|0|0.12
+3|chuyển hóa chất, thuốc và pin cúc áo lên tủ cao có khóa.|-|10|3|0.36
+4|Sau đó mới gắn khóa ngăn kéo và chặn cửa.|-|10|0|0.12
+4|Lau sạch mặt tủ, dán, chờ đủ giờ rồi mới kéo thử.|-|10|3|0.36
+5|Khóa chỉ giúp mình thêm vài giây,|-|10|0|0.12
+5|không thay được người trông con.|-|10|3|0.36
+6|Nhà bạn đã khóa ngăn nào rồi?|-|8|6|0.9

@@ -1,0 +1,10 @@
+0|Mẹ bảo không, bố lén cho.|-|14|8|0.05
+0|Quen không?|-|14|8|0.36
+1|Từ đó, con biết ngay phải đi hỏi ai.|-|10|0|0.36
+2|Thử một quy ước: người nào nói trước,|Thử 1 quy ước: người nào nói trước,|10|0|0.12
+2|thì người kia không cãi trước mặt con.|-|10|3|0.36
+3|Không đồng ý thì tối bàn riêng.|-|10|0|0.12
+3|Chỉ cần thống nhất ba việc: an toàn, giờ ngủ, đồ ngọt.|Chỉ cần thống nhất 3 việc: an toàn, giờ ngủ, đồ ngọt.|10|3|0.36
+4|Còn lại, bố làm kiểu bố, mẹ làm kiểu mẹ.|-|10|0|0.36
+5|Với ông bà cũng thế: nhờ đúng ba điều, đừng đưa cả danh sách.|Với ông bà cũng thế: nhờ đúng 3 điều, đừng đưa cả danh sách.|10|0|0.36
+6|Nhà bạn ai dễ hơn? Gắn thẻ người đó vào đây!|-|8|6|0.9

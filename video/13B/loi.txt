@@ -1,0 +1,14 @@
+0|Bột mì, muối, nước:|-|14|8|0.05
+0|xong một buổi chiều!|-|14|8|0.36
+1|Hai cốc bột mì, một cốc muối,|2 cốc bột mì, 1 cốc muối,|10|0|0.12
+1|thêm nước ấm từ từ.|-|10|3|0.36
+2|Nhào tới khi hết dính tay.|-|10|0|0.12
+2|Khô thì thêm nước, ướt thì thêm bột.|-|10|3|0.36
+3|Chia ba phần, thêm chút màu thực phẩm. Con được chọn màu.|Chia 3 phần, thêm chút màu thực phẩm. Con được chọn màu.|10|0|0.36
+4|Lăn dài,|-|10|0|0.12
+4|ấn dẹt,|-|10|3|0.12
+4|xé nhỏ là đủ vui.|-|10|0|0.36
+5|Đất này rất mặn, không được cho con ăn!|-|10|0|0.12
+5|Bé hay bỏ đồ vào miệng, hoặc dị ứng lúa mì, thì đừng chơi.|-|10|3|0.36
+6|Cất hộp kín trong tủ lạnh, dùng vài ngày rồi bỏ.|-|10|0|0.12
+6|Con bạn chọn màu gì?|-|8|6|0.9

@@ -1,0 +1,10 @@
+0|Xe đỏ kìa!|-|14|8|0.05
+0|Ai thấy trước người đó thắng!|-|14|8|0.36
+1|Trò một: săn xe đỏ. Mười phút đổi một màu.|Trò 1: săn xe đỏ. 10 phút đổi 1 màu.|10|0|0.36
+2|Trò hai: mình kêu, con đoán con gì.|Trò 2: mình kêu, con đoán con gì.|10|0|0.12
+2|Rồi con kêu, mình đoán sai!|-|10|3|0.36
+3|Trò ba: hát rồi bỏ trống chữ cuối, cho con điền.|Trò 3: hát rồi bỏ trống chữ cuối, cho con điền.|10|0|0.36
+4|Trò bốn: gấu hỏi, con trả lời.|Trò 4: gấu hỏi, con trả lời.|10|0|0.12
+4|Con đi đâu đấy? Con hay kể với gấu lắm.|“Con đi đâu đấy?” Con hay kể với gấu lắm.|10|3|0.36
+5|Người chơi cùng con là người ngồi cạnh, không phải người lái nhé.|-|10|0|0.36
+6|Còn trò nào nữa? Bình luận cho cả nhà cùng dùng dịp Tết!|-|8|6|0.9

@@ -1,0 +1,11 @@
+0|Chụp một tấm ảnh con|Chụp 1 tấm ảnh con|14|8|0.05
+0|trước khi vào chợ Tết!|-|14|8|0.36
+1|Chỗ đông, quay đi vài giây là có thể không thấy con.|-|10|0|0.12
+1|Tấm ảnh giúp bạn nhớ con mặc gì.|-|10|3|0.36
+2|Dặn con, điều một: không thấy bố mẹ thì đứng yên, và gọi to.|Dặn con, điều 1: không thấy bố mẹ thì đứng yên, và gọi to.|10|0|0.36
+3|Điều hai: tìm cô bán hàng, hoặc chú bảo vệ,|Điều 2: tìm cô bán hàng, hoặc chú bảo vệ,|10|0|0.12
+3|không đi theo ai ra ngoài.|-|10|3|0.36
+4|Còn việc của mình: để tờ giấy ghi số điện thoại trong túi áo con.|-|10|0|0.36
+5|Tuổi này con chưa nhớ chắc đâu, nên nắm tay vẫn là chính.|-|10|0|0.36
+6|Lạc thật thì báo bảo vệ ngay, đừng tự tìm một mình quá lâu.|-|10|0|0.12
+6|Gửi cho nhà nào sắp đi chợ Tết nhé!|-|8|6|0.9

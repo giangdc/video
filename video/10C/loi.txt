@@ -1,0 +1,12 @@
+0|Con vẽ kín tường rồi.|-|14|8|0.05
+0|Lau có ra không?|-|14|8|0.36
+1|Màu ghi rửa được cũng khác nhau lắm.|Màu ghi “rửa được” cũng khác nhau lắm.|10|0|0.36
+2|Nên thử trước: vẽ lên góc khuất,|-|10|0|0.12
+2|chờ một tiếng,|-|10|3|0.12
+2|rồi lau bằng khăn ẩm.|-|10|0|0.36
+3|Chọn thân to, ngắn, khó gãy.|-|10|0|0.12
+3|Tránh nắp nhỏ rời, vì con dễ hóc.|-|10|3|0.36
+4|Xem nhãn: đúng tuổi, có dấu hợp quy.|-|10|0|0.12
+4|Không độc không có nghĩa là ăn được.|“Không độc” không có nghĩa là ăn được.|10|3|0.36
+5|Và cho con một chỗ được vẽ thoải mái, thì tường nhà đỡ khổ.|Và cho con 1 chỗ được vẽ thoải mái, thì tường nhà đỡ khổ.|10|0|0.36
+6|Tường nhà bạn còn trắng không?|-|8|6|0.9

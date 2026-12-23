@@ -1,0 +1,12 @@
+0|Đừng bao giờ hứa với con:|-|14|8|0.05
+0|tiêm không đau đâu!|“Tiêm không đau đâu!”|14|8|0.36
+1|Chơi bác sĩ trước vài ngày. Hôm nay gấu đau bụng, con khám cho gấu nhé.|-|10|0|0.36
+2|Nghe tim gấu,|-|10|0|0.12
+2|soi tai gấu,|-|10|3|0.12
+2|bảo gấu há miệng: a!|-|10|0|0.36
+3|Cho gấu nói: em sợ. Rồi xem con dỗ gấu ra sao.|Cho gấu nói: “Em sợ!” Rồi xem con dỗ gấu ra sao.|10|0|0.36
+4|Với tiêm thì nói thật:|-|10|0|0.12
+4|hơi đau một chút, nhanh thôi, bố ôm con.|“Hơi đau một chút, nhanh thôi, bố ôm con.”|10|3|0.36
+5|Và đừng dọa: hư là bác sĩ tiêm.|Và đừng dọa: “Hư là bác sĩ tiêm!”|10|0|0.12
+5|Dọa một lần, sợ cả năm.|Dọa 1 lần, sợ cả năm.|10|3|0.36
+6|Gấu khỏe rồi, được dán một ngôi sao. Mai tới lượt con!|-|8|6|0.9

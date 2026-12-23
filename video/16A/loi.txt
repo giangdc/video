@@ -1,0 +1,12 @@
+0|Hai giờ sáng:|2 giờ sáng:|14|8|0.05
+0|bố ơi, dậy chơi xếp hình!|“Bố ơi, dậy chơi xếp hình!”|14|8|0.36
+1|Bật đèn, nói chuyện, là con tưởng sáng luôn.|-|10|0|0.36
+2|Nên giữ mọi thứ thật chán: đèn tối, nói thì thầm,|-|10|0|0.12
+2|chỉ một câu: đang giờ ngủ.|chỉ 1 câu: “Đang giờ ngủ.”|10|3|0.36
+3|Kiểm tra nhanh: nóng quá, lạnh quá,|-|10|0|0.12
+3|khát nước, buồn tè, tắc mũi.|-|10|3|0.36
+4|Nhìn lại ban ngày: ngủ trưa có muộn quá không,|-|10|0|0.12
+4|tối có xem màn hình sát giờ ngủ không.|-|10|3|0.36
+5|Con ngáy to, khó thở, hay quấy khóc nhiều đêm,|-|10|0|0.12
+5|thì đi khám nhé.|-|10|3|0.36
+6|Bố mẹ nào đang thức, điểm danh nào!|-|8|6|0.9

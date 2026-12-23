@@ -1,0 +1,11 @@
+0|Năm đứa trẻ,|5 đứa trẻ,|14|8|0.05
+0|một phòng khách. Cứu!|1 phòng khách. Cứu!|14|8|0.36
+1|Trò một, tượng đá: nhạc bật thì nhảy,|Trò 1, tượng đá: nhạc bật thì nhảy,|10|0|0.12
+1|nhạc tắt thì đứng im!|-|10|3|0.36
+2|Trò hai: giữ bóng bay không chạm đất.|Trò 2: giữ bóng bay không chạm đất.|10|0|0.12
+2|Bóng nổ thì nhặt hết mảnh ngay, rất dễ hóc.|-|10|3|0.36
+3|Trò ba, hầm chăn: hai cái ghế, một cái chăn, bò qua!|Trò 3, hầm chăn: 2 cái ghế, 1 cái chăn, bò qua!|10|0|0.36
+4|Đồ chơi mảnh nhỏ của anh chị thì chuyển lên bàn cao.|-|10|0|0.36
+5|Và phân công đúng một người lớn trông, theo ca.|Và phân công đúng 1 người lớn trông, theo ca.|10|0|0.12
+5|Ai cũng trông, nghĩa là không ai trông.|-|10|3|0.36
+6|Tết này nhà bạn có mấy đứa trẻ?|-|8|6|0.9

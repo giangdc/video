@@ -1,0 +1,11 @@
+0|Bằng tuổi con chị A,|“Bằng tuổi con chị A,|14|8|0.05
+0|mà chưa biết nói à?|mà chưa biết nói à?”|14|8|0.36
+1|Nghe câu này, bố mẹ nào cũng nhói một cái.|-|10|0|0.36
+2|Có tháng con bận tập chạy nên ít từ mới.|-|10|0|0.12
+2|Tháng sau lại nói cả tràng.|-|10|3|0.36
+3|Hãy so con với chính con:|-|10|0|0.12
+3|tháng trước chưa nhảy được hai chân, tháng này nhảy rồi!|tháng trước chưa nhảy được 2 chân, tháng này nhảy rồi!|10|3|0.36
+4|Vẫn xem mốc phát triển, để biết lúc nào cần hỏi bác sĩ,|-|10|0|0.12
+4|không phải để chấm điểm con.|-|10|3|0.36
+5|Khi bị so sánh, cứ đáp: dạ, mỗi đứa một kiểu cô ạ!|Khi bị so sánh, cứ đáp: “Dạ, mỗi đứa một kiểu cô ạ!”|10|0|0.36
+6|Tháng này con bạn mới biết làm gì? Khoe ở đây đi!|-|8|6|0.9

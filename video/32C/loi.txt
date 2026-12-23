@@ -1,0 +1,9 @@
+0|Hai trăm thẻ học,|200 thẻ học,|14|8|0.05
+0|con chơi đúng một lần. Vì sao?|con chơi đúng 1 lần. Vì sao?|14|8|0.36
+1|Vì giơ thẻ hỏi liên tục thì giống kiểm tra, không giống chơi.|-|10|0|0.36
+2|Lấy ra mười thẻ thôi, toàn thứ con gặp hằng ngày.|Lấy ra 10 thẻ thôi, toàn thứ con gặp hằng ngày.|10|0|0.36
+3|Rồi cho con đi tìm đồ thật: thẻ chuối, đặt cạnh quả chuối.|-|10|0|0.36
+4|Nếu mua, chọn thẻ dày, góc tròn, mỗi thẻ một hình.|Nếu mua, chọn thẻ dày, góc tròn, mỗi thẻ 1 hình.|10|0|0.36
+5|Còn tự làm thì in ảnh ông bà, in con mèo nhà mình.|-|10|0|0.12
+5|Bộ đó dễ mê hơn nhiều!|-|10|3|0.36
+6|Bạn đội mua, hay đội tự làm?|-|8|6|0.9

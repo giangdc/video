@@ -1,0 +1,39 @@
+# Mã<TAB>Cần kiểm gì trước khi dựng video. Kiểm xong KHÔNG xóa dòng, dùng: python3 kiem_truoc_khi_gen.py --xac-nhan MÃ "ghi chú"
+38A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: bỏng nước sôi
+39A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: nước trong nhà
+39C	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: hộp sơ cứu
+40A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: nuốt pin cúc áo
+41A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: chảy máu cam
+42A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: ban công, cửa sổ
+42C	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: chở con xe máy
+44C	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: chụp tai chống ồn
+46A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: khói thuốc
+46C	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: bóng bay
+47C	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: đồ chơi được tặng
+48C	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: say xe
+50A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: táo bón
+51A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: đánh răng
+51C	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: gối cho bé
+55C	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: từ cũi sang giường
+57A	Bài sức khỏe của bộ ngày 1-60, chưa kiểm lại đợt 23/12/2026: vùng riêng tư
+63A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (hóc dị vật)
+63C	Chưa mở được trang gốc: số "khoảng 9 bé mỗi năm" của CPSC Mỹ
+65A	Chưa mở được trang gốc: mốc 11-14 giờ ngủ cho bé 1-2 tuổi
+65C	Chưa mở được trang gốc: DEET tối đa 30%, không dùng dưới 2 tháng
+66C	Chưa mở được trang gốc: cách cất và cho uống thuốc
+68A	Chưa mở được trang gốc: nghỉ 15 phút sau khi nôn. Mốc 6 tiếng không tè lấy từ hướng dẫn sốt xuất huyết
+72A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (ngã đập đầu)
+78A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (tay chân miệng). Xem Bộ Y tế có thay Quyết định 292/QĐ-BYT năm 2024 chưa
+81C	Chưa mở được trang gốc: bỏ bình 12-18 tháng, 2 tuổi uống cốc hở
+84A	Chưa mở được trang gốc: mốc cơn hoảng sợ quá 30 phút, hơn 1 lần mỗi tuần
+93A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (sốt xuất huyết). Xem Bộ Y tế có thay Quyết định 3848/QĐ-BYT năm 2026 chưa. Mốc "nôn từ 3 lần/ngày" của CDC Mỹ chưa mở được trang gốc
+96A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (say nóng, sốc nhiệt)
+96C	Chưa mở được trang gốc: kính tối không chặn UV tệ hơn không đeo
+99C	Ý siro, miếng dán "tăng đề kháng" viết theo hiểu biết chung
+100A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (tự kỷ). Chưa mở được trang gốc CDC: mốc 18 tháng, 3 tuổi
+100C	Chưa mở được trang gốc: hạt nở trong nước
+102A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (tiêm chủng). Xem Bộ Y tế có thay Thông tư 13/2026/TT-BYT chưa. Chưa mở được trang gốc: không uống hạ sốt phòng trước, trễ lịch thì tiêm tiếp
+106A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (đuối nước)
+110A	Nên nhờ bác sĩ/điều dưỡng xem lại lời đọc (sốc phản vệ)
+110C	Chưa mở được trang gốc: tắm lá. Ý không tự mua kem corticoid viết theo hiểu biết chung
+116C	Chưa mở được trang gốc: loại chắn cho đầu cầu thang

@@ -1,0 +1,16 @@
+import { Easing, INK, at, big, chay, clamp, dad, kid, lerp, rr, txt } from "../chung.js";
+import { noi, tick } from "../do-vat.js";
+import { BLU, RED, dem, giot, giuong, nhun, phong, sao, tay, td, tim } from "../bo.js";
+import { ao, dau2, mui, nhiet } from "../bo2.js";
+import { DUR, CUES } from "./cues.js";
+const { sin, cos, PI, abs, min, max, floor } = Math;
+const { T, cue, b, p } = dau2("16c", "Nhiệt ẩm kế phòng ngủ", DUR, CUES, (q) => [[.05, "whoosh", .7], [.6, "whoosh", .7], [q(0, 1), "stamp", .8]]);
+const O = "#F2A33A";
+function s0(t) { const v = b(t, 0), u = (t % .9) / .9, k = Easing.easeOutCubic(clamp(u * 1.5)); phong("dem", 1400, () => giuong(540, 1400, 1.08)); kid(330, 1070, .85, t, { mood: v ? "grin" : "flat", body: O, armR: [150, 160] }); at(lerp(560, 900, k), lerp(1230, 860, k) + (u > .7 ? 60 * (u - .7) : 0), 1, k * .7, () => { rr(-240, -85, 480, 170, 60, "#8C6BD1"); for (const q of [-140, 0, 140]) sao(q, 0, .7, "#FFE08A"); }); td("ĐẮP CHĂN 3 LẦN", v ? "ĐẠP CẢ 3!" : "con vẫn...", { ca: v ? INK : RED, cb: v ? RED : INK, sa: 108, sb: v ? 156 : 110 }); }
+function s1(t) { phong("tim", 1400, () => { dad(300, 990, .93, t, { mood: "tired", tilt: nhun(t, .012, 40) }); kid(790, 1110, .98, t, { mood: "o", body: O }); }); td("Lạnh hay nóng?", "TIN AI?", { sb: 170, sa: 108 }); noi("LẠNH!", 300, 740, 330, p(t, 1, 0, .2), { size: 90, h: 150, col: BLU }); noi("NÓNG!", 790, 830, 330, p(t, 1, 0, 1.1), { size: 90, h: 150, col: RED }); for (let i = 0; i < 2; i++) giot(690 + i * 200, 1060 + ((t * 90 + i * 30) % 60), 12); }
+function s2(t) { phong("lam", 1400); td("NHIỆT ẨM KẾ", "cho mình CON SỐ", { ca: RED, cb: INK, sa: 122, sb: 98 }); rr(160, 1230, 760, 40, 12, "#C98F55"); nhiet(540, 1000, 1.45, "26°", "60%", 1); txt("(số ví dụ)", 540, 1330, 44, { color: "#5B6670" }); }
+function s3(t) { const v = b(t, 3); phong("cam", 1400, () => { kid(560, 1080, 1.12, t, { mood: v ? "o" : "smile", body: O }); }); td(v ? "ẨM MỒ HÔI?" : "Nhưng nhớ", v ? "BỚT 1 LỚP" : "SỜ GÁY, LƯNG", { sb: v ? 142 : 122, sa: v ? 116 : 104 }); at(270, 1190, 1.05, 1.2, () => tay(0, 0, 1, 0)); if (v) { for (let i = 0; i < 3; i++) giot(420 + i * 130, 960 + ((t * 90 + i * 25) % 70), 14); at(870, 860, p(t, 3, 1, .8), .2, () => ao(0, 0, .6, 0, false, "#4C8FD6")); } }
+function s4(t) { phong("luc", 1400); td("Nhận hàng:", "SO 2 CHIẾC", { sb: 146 }); rr(80, 1230, 920, 40, 12, "#C98F55"); nhiet(290, 1050, 1.08, "26°", "60%"); nhiet(790, 1050, 1.08 * p(t, 4, 0, .6), "27°", "58%"); at(540, 780, p(t, 4, 0, 1.6), 0, () => big("lệch bao nhiêu?", 0, 0, 92, { color: BLU })); }
+function s5(t) { phong("hong", 1400, () => kid(300, 1125, .95, t, { mood: "smile", body: O, lookY: -7, lookX: 5, armR: [150, -80] })); td("NẮP PIN CHẮC", "để XA TẦM TAY", { ca: RED, cb: INK, sa: 116, sb: 104 }); rr(560, 880, 460, 40, 12, "#C98F55"); nhiet(790, 745, .85); mui(860, 1300, 860, 960, RED, 20); }
+function s6(t) { phong("vang", 1430, () => kid(290, 1115, 1.02, t, { mood: "grin", body: O, armR: [165, nhun(t, 20, 9)] })); td("Đồng hồ có sẵn?", "KHỎI MUA THÊM", { sb: 110, sa: 104 }); at(750, 1040, 1, 0, () => { rr(-240, -160, 480, 320, 40, "#33302F"); txt("21:30", 0, -40, 140, { color: "#A7F0C4" }); txt("26°C", 0, 80, 84, { color: "#FFE08A" }); }); tick(960, 870, 1.5 * p(t, 6, 0, 1)); }
+chay([s0, s1, s2, s3, s4, s5, s6], T, CUES, 99);

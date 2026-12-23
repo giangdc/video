@@ -1,0 +1,12 @@
+0|Nhìn từ sau,|-|14|8|0.05
+0|chỉ thấy balo mọc hai cái chân!|chỉ thấy balo mọc 2 cái chân!|14|8|0.36
+1|Balo to thì đẹp thật, nhưng con đeo không nổi.|-|10|0|0.36
+2|Đo lưng con từ vai đến hông.|-|10|0|0.12
+2|Balo không nên dài hơn đoạn đó.|-|10|3|0.36
+3|Thử bỏ đủ một bộ quần áo, bình nước và khăn.|-|10|0|0.12
+3|Vừa là đủ.|-|10|3|0.36
+4|Có quai cài ngang ngực thì đỡ tuột.|-|10|0|0.12
+4|Khóa kéo to để con tự mở.|-|10|3|0.36
+5|Tên con ghi bên trong.|-|10|0|0.12
+5|Đừng thêu to bên ngoài cho người lạ đọc được.|-|10|3|0.36
+6|Đo lưng con trước, rồi hẵng mua nhé!|-|8|6|0.9

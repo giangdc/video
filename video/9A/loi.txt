@@ -1,0 +1,12 @@
+0|Con vừa đánh bạn.|-|14|8|0.05
+0|Khoan bắt con xin lỗi!|-|14|8|0.36
+1|Bước một, chặn tay con lại, nói ngắn:|Bước 1: chặn tay con lại, nói ngắn:|10|0|0.12
+1|bố không để con đánh.|“Bố không để con đánh.”|10|3|0.36
+2|Bước hai, hỏi han bạn bị đau trước.|Bước 2: hỏi han bạn bị đau trước.|10|0|0.12
+2|Con sẽ thấy ai đang cần được quan tâm.|-|10|3|0.36
+3|Bước ba, đưa con câu để dùng lần sau:|Bước 3: đưa con câu để dùng lần sau:|10|0|0.12
+3|cho mình mượn với!|“Cho mình mượn với!”|10|3|0.36
+4|Con đưa lại đồ chơi cho bạn cũng là xin lỗi.|-|10|0|0.36
+5|Nếu lặp lại nhiều, ghi xem con hay đánh lúc nào.|-|10|0|0.12
+5|Thường là lúc đói, buồn ngủ hoặc đông người.|-|10|3|0.36
+6|Nhà bạn xử lý cảnh này thế nào?|-|8|6|0.9

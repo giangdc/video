@@ -1,0 +1,12 @@
+0|Bát dính bàn,|-|14|8|0.05
+0|con có hất nổi không?|-|14|8|0.36
+1|Tùy mặt bàn đấy. Bàn sần thường khó dính hơn bàn nhẵn.|-|10|0|0.36
+2|Nên thử ngay khi nhận hàng:|-|10|0|0.12
+2|ấn xuống, rồi nhấc lên.|-|10|3|0.36
+3|Thứ giúp con nhiều hơn lại là cái thìa:|-|10|0|0.12
+3|cán ngắn, to, lòng nông.|-|10|3|0.36
+4|Bát thì chọn thành đứng, để con có chỗ gạt thức ăn vào thìa.|-|10|0|0.36
+5|Xem nhãn dùng cho thực phẩm,|-|10|0|0.12
+5|và có được cho vào lò vi sóng không.|-|10|3|0.36
+6|Trải tấm nilon dưới ghế là xong.|-|10|0|0.12
+6|Bát nhà bạn có dính không?|-|8|6|0.9

@@ -1,0 +1,10 @@
+0|Con sắp đi lớp?|-|14|8|0.05
+0|Khoan dạy chữ đã!|-|14|8|0.36
+1|Tập năm việc này trước.|Tập 5 việc này trước.|10|0|0.12
+1|Tự xúc ăn, dù rơi vãi.|-|10|3|0.36
+2|Tự uống nước bằng cốc.|-|10|0|0.36
+3|Biết báo khi muốn đi vệ sinh, hoặc khi bị đau.|-|10|0|0.36
+4|Tự cởi giày, cất vào chỗ của mình.|-|10|0|0.36
+5|Nhận ra tên mình khi cô gọi. Nói được tên thì càng tốt.|-|10|0|0.36
+6|Mỗi tuần tập một việc thôi.|-|10|0|0.12
+6|Bé nhà bạn có mấy trên năm rồi?|Bé nhà bạn có mấy trên 5 rồi?|8|6|0.9

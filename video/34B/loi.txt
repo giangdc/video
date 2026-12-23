@@ -1,0 +1,10 @@
+0|Nhắm mắt lại. Nghe này!|-|14|8|0.05
+0|Đố bạn đó là tiếng gì?|-|14|8|0.36
+1|Là cái thìa gõ vào cốc! Trò này chỉ cần đôi tai.|-|10|0|0.36
+2|Cho con quay lưng lại. Mình làm ra một tiếng động, con đoán.|Cho con quay lưng lại. Mình làm ra 1 tiếng động, con đoán.|10|0|0.36
+3|Lắc chìa khóa.|-|10|0|0.12
+3|Vò tờ giấy.|-|10|3|0.12
+3|Rót nước vào cốc.|-|10|0|0.36
+4|Hết đồ thì cùng nghe ngoài cửa: tiếng xe, tiếng chim, tiếng rao.|-|10|0|0.36
+5|Muốn đoán thì phải im. Tự nhiên cả nhà yên được vài phút!|-|10|0|0.36
+6|Con bạn đoán tiếng gì nhanh nhất? Mình cá là tiếng bóc bánh!|-|8|6|0.9

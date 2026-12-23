@@ -1,0 +1,10 @@
+0|Con con con con muốn...|-|14|8|0.05
+0|Nghe con lắp, đừng vội nhắc nói lại!|-|14|8|0.36
+1|Tầm hai đến năm tuổi, nhiều bé có lúc nói lắp. Phần lớn rồi tự hết.|Tầm 2-5 tuổi, nhiều bé có lúc nói lắp. Phần lớn rồi tự hết.|10|0|0.36
+2|Câu: nói từ từ thôi, dễ làm con thấy mình nói sai.|Câu “Nói từ từ thôi!” dễ làm con thấy mình nói sai.|10|0|0.36
+3|Thay vào đó, nhìn con, chờ con nói hết câu.|-|10|0|0.12
+3|Và tự mình nói chậm lại.|-|10|3|0.36
+4|Kéo dài quá sáu tháng, nặng dần, hoặc con gồng mặt, sợ nói,|Kéo dài quá 6 tháng, nặng dần, hoặc con gồng mặt, sợ nói,|10|0|0.12
+4|thì đưa con đi khám.|-|10|3|0.36
+5|Mỗi ngày vài phút, tắt hết tiếng ồn, chỉ nghe con nói.|-|10|0|0.36
+6|Gửi cho người hay sửa lời con nhất nhà nhé!|-|8|6|0.9

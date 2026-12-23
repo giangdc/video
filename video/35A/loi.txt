@@ -1,0 +1,8 @@
+0|Mới đi được năm bước,|Mới đi được 5 bước,|14|8|0.05
+0|con giơ tay: bế! Bế bố!|con giơ tay: “Bế! Bế bố!”|14|8|0.36
+1|Đường của mình mười phút, với chân con là dài gấp mấy lần.|Đường của mình 10 phút, với chân con là dài gấp mấy lần.|10|0|0.36
+2|Hỏi con trước: con mỏi chân, hay con muốn ôm?|-|10|0|0.36
+3|Muốn ôm thì ngồi xuống ôm thật chặt, rồi đi tiếp.|-|10|0|0.36
+4|Mỏi thì chia nhỏ đường: đi tới gốc cây kia, bố bế một đoạn.|Mỏi thì chia nhỏ đường: đi tới gốc cây kia, bố bế 1 đoạn.|10|0|0.36
+5|Hoặc đổi kiểu đi: nhảy qua vạch gạch, đi rón rén như mèo.|-|10|0|0.36
+6|Còn con mệt thật thì cứ bế. Vài năm nữa, muốn bế cũng không được!|-|8|6|0.9

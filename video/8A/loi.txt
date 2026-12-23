@@ -1,0 +1,9 @@
+0|Hai tuổi rưỡi,|2 tuổi rưỡi,|14|8|0.05
+0|con nói bao nhiêu từ là ổn?|-|14|8|0.36
+1|Theo CDC, lúc ba mươi tháng, đa số trẻ nói được khoảng năm mươi từ.|Theo CDC, lúc 30 tháng, đa số trẻ nói được khoảng 50 từ.|10|0|0.36
+2|Và biết ghép hai từ trở lên, kiểu như: chó chạy.|Và biết ghép 2 từ trở lên, kiểu như: “Chó chạy”.|10|0|0.36
+3|Con cũng gọi được tên đồ vật trong sách, khi mình chỉ vào và hỏi.|-|10|0|0.36
+4|Dán tờ giấy lên tủ lạnh, nghe con nói từ nào thì ghi từ đó.|-|10|0|0.36
+5|Chưa đủ không có nghĩa là có vấn đề.|-|10|0|0.12
+5|Nhưng đừng ngồi chờ, hãy hỏi bác sĩ nhi để được kiểm tra sớm.|-|10|3|0.36
+6|Từ con bạn hay nói nhất dạo này là gì?|-|8|6|0.9

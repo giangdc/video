@@ -1,0 +1,11 @@
+0|Quái vật này|-|14|8|0.05
+0|sẽ dọn đồ chơi giúp bạn!|-|14|8|0.36
+1|Câu: dọn đồ đi, nói mười lần, sàn vẫn y nguyên.|“Dọn đồ đi!” nói 10 lần, sàn vẫn y nguyên.|10|0|0.36
+2|Thử vẽ cái miệng lên hộp:|-|10|0|0.12
+2|quái vật đói quá, nó muốn ăn ô tô!|“Quái vật đói quá, nó muốn ăn ô tô!”|10|3|0.36
+3|Con cho ô tô vào, rồi cho gấu vào.|-|10|0|0.12
+3|Nhớ làm tiếng nhai thật to.|-|10|3|0.36
+4|Hoặc bật đúng một bài hát, hết bài là hết giờ dọn.|Hoặc bật đúng 1 bài hát, hết bài là hết giờ dọn.|10|0|0.36
+5|Tuổi này con cần dọn cùng:|-|10|0|0.12
+5|bố nhặt một, con nhặt một.|bố nhặt 1, con nhặt 1.|10|3|0.36
+6|Tối nay cho quái vật ăn thử nhé!|-|8|6|0.9

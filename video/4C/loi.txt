@@ -1,0 +1,12 @@
+0|Mỗi lần con rửa tay,|-|14|8|0.05
+0|là lưng mình đau một lần!|-|14|8|0.36
+1|Con muốn tự rửa mà với không tới, nên lần nào cũng phải bế.|-|10|0|0.36
+2|Một cái bậc kê chân giúp được ba việc:|1 cái bậc kê chân giúp được 3 việc:|10|0|0.12
+2|rửa tay, đánh răng, đặt chân khi ngồi bồn cầu.|-|10|3|0.36
+3|Khi chọn, lật mặt dưới xem trước.|-|10|0|0.12
+3|Phải có cao su chống trượt.|-|10|3|0.36
+4|Ấn thử từng góc, không được bập bênh.|-|10|0|0.12
+4|Rồi xem tải trọng ghi trên nhãn.|-|10|3|0.36
+5|Dùng xong nhớ cất,|-|10|0|0.12
+5|đừng để gần cửa sổ hay ban công, vì con sẽ trèo.|-|10|3|0.36
+6|Con nhà bạn tự rửa tay được chưa?|-|8|6|0.9

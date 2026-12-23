@@ -1,0 +1,10 @@
+0|Đừng bỏ bỉm cho con|-|12|8|0.03
+0|khi chưa thấy bốn điều này!|khi chưa thấy 4 điều này!|12|8|0.38
+1|Một, bỉm khô được khoảng hai tiếng liền.|1. Bỉm khô được khoảng 2 tiếng liền.|10|0|0.32
+2|Hai, con biết báo,|2. Con biết báo,|8|2|0.08
+2|bằng lời hay chạy ra góc quen.|-|10|0|0.32
+3|Ba, con tự kéo quần chun lên xuống được.|3. Con tự kéo quần chun lên xuống được.|10|0|0.32
+4|Bốn, con tò mò, chịu ngồi thử lên bô.|4. Con tò mò, chịu ngồi thử lên bô.|10|2|0.35
+5|Chưa đủ thì chờ vài tuần rồi thử lại.|-|10|0|0.15
+5|Con nhà khác bỏ sớm, không có nghĩa con mình chậm.|-|8|-2|0.35
+6|Bé nhà bạn được mấy trên bốn?|Bé nhà bạn được mấy trên 4?|8|6|0.9

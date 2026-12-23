@@ -1,0 +1,11 @@
+0|Khoan đăng!|-|14|8|0.05
+0|Ảnh này đang lộ trường của con.|-|14|8|0.36
+1|Một: có lộ tên trường, đồng phục, biển số nhà không?|-|10|0|0.36
+2|Hai: con có mặc đủ đồ không?|-|10|0|0.12
+2|Ảnh tắm, ảnh thay đồ thì không bao giờ đăng.|-|10|3|0.36
+3|Ba: sau này con xem có xấu hổ không?|-|10|0|0.12
+3|Ảnh ăn vạ thì để trong máy thôi.|-|10|3|0.36
+4|Bốn: có đang ở đúng chỗ đó không?|-|10|0|0.12
+4|Về nhà rồi hãy đăng.|-|10|3|0.36
+5|Kênh này nói về con, mà chỉ dùng hình vẽ. Mình cố ý đấy.|-|10|0|0.36
+6|Bạn có đăng mặt con không? Mình muốn nghe cả hai phía.|Bạn có đăng mặt con không? Mình muốn nghe cả 2 phía.|8|6|0.9

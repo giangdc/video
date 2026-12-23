@@ -1,0 +1,9 @@
+0|Mệt quá thì nằm xuống đi.|-|14|8|0.05
+0|Trò này bố mẹ chỉ việc nằm!|-|14|8|0.36
+1|Bố là ngọn núi. Ô tô của con leo từ chân lên đỉnh.|-|10|0|0.36
+2|Núi chống tay lên một chút, là có đường hầm.|Núi chống tay lên 1 chút, là có đường hầm.|10|0|0.36
+3|Thỉnh thoảng núi lửa rung lên. Xe chạy mau!|-|10|0|0.36
+4|Phủ cái khăn là núi tuyết. Con cào tuyết,|-|10|0|0.12
+4|mình được gãi lưng!|-|10|3|0.36
+5|Mười phút như thế: con được chơi, mình được nằm.|10 phút như thế: con được chơi, mình được nằm.|10|0|0.36
+6|Gửi cho người đang mệt nhất nhà ngay!|-|8|6|0.9

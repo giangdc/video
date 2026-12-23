@@ -1,0 +1,9 @@
+0|Đừng nấu gói mì ống này vội.|-|14|8|0.05
+0|Nó sắp thành vòng cổ đấy!|-|14|8|0.36
+1|Chọn loại mì to nhất, thêm một sợi dây giày.|Chọn loại mì to nhất, thêm 1 sợi dây giày.|10|0|0.36
+2|Quấn băng dính quanh đầu dây cho cứng, đầu kia buộc chặt.|-|10|0|0.36
+3|Con luồn từng ống một. Tay này giữ, tay kia kéo.|-|10|0|0.36
+4|Tô màu rồi xâu xen kẽ: đỏ, vàng, đỏ, vàng.|-|10|0|0.36
+5|Ngồi cạnh con, đừng để con bỏ mì sống vào miệng.|-|10|0|0.12
+5|Chơi xong tháo vòng, cất dây.|-|10|3|0.36
+6|Vòng đầu tiên con sẽ tặng ai?|-|8|6|0.9

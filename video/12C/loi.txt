@@ -1,0 +1,12 @@
+0|Giày con chật rồi,|-|14|8|0.05
+0|mà con không nói đâu!|-|14|8|0.36
+1|Cho con đứng lên tờ giấy,|-|10|0|0.12
+1|đánh dấu gót và ngón dài nhất.|-|10|3|0.36
+2|Đo cả hai chân, lấy chân dài hơn.|Đo cả 2 chân, lấy chân dài hơn.|10|0|0.36
+3|Cộng thêm khoảng một phân cho ngón chân cử động,|Cộng thêm khoảng 1 cm cho ngón chân cử động,|10|0|0.12
+3|rồi so với chiều dài lòng giày.|-|10|3|0.36
+4|Chọn đế mềm, bẻ được ở phần mũi,|-|10|0|0.12
+4|không trơn,|-|10|3|0.12
+4|quai dán để con tự mang.|-|10|0|0.36
+5|Đừng mua dư hai cỡ để dành, con dễ vấp.|Đừng mua dư 2 cỡ để dành, con dễ vấp.|10|0|0.12
+5|Vài tháng đo lại một lần nhé.|Vài tháng đo lại 1 lần nhé.|8|6|0.9

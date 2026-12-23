@@ -1,0 +1,11 @@
+0|Sáng mười hai màu,|Sáng 12 màu,|14|8|0.05
+0|chiều còn đúng một: nâu!|chiều còn đúng 1: nâu!|14|8|0.36
+1|Thử đưa đúng hai màu một lần.|-|10|0|0.12
+1|Vàng với đỏ, trộn vào ra cam.|Vàng với đỏ, trộn vào ra cam.|10|3|0.36
+2|Thêm cái khay để đỡ dính thảm,|-|10|0|0.12
+2|một cây lăn, và hai khuôn to.|1 cây lăn, và 2 khuôn to.|10|3|0.36
+3|Dụng cụ nhỏ xíu thì cất đi.|-|10|0|0.36
+4|Xem nhãn tuổi, dấu hợp quy.|-|10|0|0.12
+4|Mùi nồng gắt thì trả lại.|-|10|3|0.36
+5|Chơi xong để con đóng nắp, cũng là một bài tập tay.|Chơi xong để con đóng nắp, cũng là 1 bài tập tay.|10|0|0.36
+6|Đất nặn nhà bạn còn mấy màu?|-|8|6|0.9

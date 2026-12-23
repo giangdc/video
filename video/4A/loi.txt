@@ -1,0 +1,12 @@
+0|Ăn không? Không!|“Ăn không?” “KHÔNG!”|14|8|0.05
+0|Tắm không? Không!|“Tắm không?” “KHÔNG!”|14|8|0.05
+0|Kẹo không? Có!|“Kẹo không?” “... CÓ!”|14|8|0.36
+1|Tuổi này con mới biết mình là một người riêng, có ý riêng.|-|10|0|0.12
+1|Nói không là cách con thử điều đó.|Nói “không” là cách con thử điều đó.|10|3|0.36
+2|Nên bớt hỏi câu có hoặc không,|-|10|0|0.12
+2|hỏi thế là đưa sẵn chữ không cho con.|hỏi thế là đưa sẵn chữ “không” cho con.|10|3|0.36
+3|Đổi thành: con mang vịt hay mang thuyền đi tắm?|Đổi thành: “Con mang vịt hay mang thuyền đi tắm?”|10|0|0.12
+3|Đằng nào cũng là đi tắm.|-|10|3|0.36
+4|Còn chuyện nguy hiểm thì không có lựa chọn.|-|10|0|0.12
+4|Qua đường là phải nắm tay.|-|10|3|0.36
+5|Câu không hài nhất con bạn từng nói là gì?|Câu “không” hài nhất con bạn từng nói là gì?|8|6|0.9

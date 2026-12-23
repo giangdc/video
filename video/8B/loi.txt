@@ -1,0 +1,13 @@
+0|Trong túi này có gì?|-|14|8|0.05
+0|Không được nhìn nhé!|-|14|8|0.36
+1|Chỉ cần một túi vải và ba món con quen:|Chỉ cần 1 túi vải và 3 món con quen:|10|0|0.12
+1|cái thìa, quả bóng, chiếc tất.|-|10|3|0.36
+2|Con thò tay vào, không nhìn, sờ rồi đoán.|-|10|0|0.36
+3|Hỏi thêm: nó mềm hay cứng?|-|10|0|0.12
+3|Tròn hay dài?|-|10|3|0.12
+3|Thế là con có thêm từ mới.|-|10|0|0.36
+4|Rồi đổi vai: con giấu, bố đoán.|-|10|0|0.12
+4|Nhớ đoán sai thật lố vào!|-|10|3|0.36
+5|Chỉ bỏ đồ to, không nhọn.|-|10|0|0.12
+5|Đồng xu, pin, cúc áo thì tuyệt đối không.|-|10|3|0.36
+6|Trong túi nhà bạn hôm nay có gì?|-|8|6|0.9

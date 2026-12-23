@@ -1,0 +1,8 @@
+0|Đi từ bếp ra cửa,|-|14|8|0.05
+0|không làm rơi. Bạn dám thử không?|-|14|8|0.36
+1|Lấy cái muôi to, đặt củ khoai tây lên.|-|10|0|0.36
+2|Con cầm hai tay cũng được. Đi thật chậm, mắt nhìn củ khoai.|Con cầm 2 tay cũng được. Đi thật chậm, mắt nhìn củ khoai.|10|0|0.36
+3|Tới đích, thả khoai vào rổ!|-|10|0|0.36
+4|Rơi thì nhặt lên đi tiếp, không phải quay lại từ đầu.|-|10|0|0.36
+5|Còn bố mẹ thì đi giật lùi, cho công bằng!|-|10|0|0.36
+6|Nhà bạn ai làm rơi nhiều nhất?|-|8|6|0.9

@@ -1,0 +1,12 @@
+0|Đồ của con|-|14|8|0.05
+0|mà để trong cốp là hỏng đấy!|-|14|8|0.36
+1|Đây là năm thứ nên để ngay cạnh chỗ ngồi.|Đây là 5 thứ nên để ngay cạnh chỗ ngồi.|10|0|0.36
+2|Hai bộ đồ thay, vì một bộ không bao giờ đủ.|2 bộ đồ thay, vì 1 bộ không bao giờ đủ.|10|0|0.12
+2|Và túi đựng đồ bẩn.|-|10|3|0.36
+3|Nước, đồ ăn mềm.|-|10|0|0.12
+3|Hạt cứng, kẹo cứng để ở nhà, dễ hóc trên xe.|-|10|3|0.36
+4|Ba món đồ chơi, đưa ra từng món một.|3 món đồ chơi, đưa ra từng món một.|10|0|0.12
+4|Và cái khăn quen mùi để con ngủ.|-|10|3|0.36
+5|Đi xe nhà thì khoảng hai tiếng dừng một lần.|Đi xe nhà thì khoảng 2 tiếng dừng 1 lần.|10|0|0.12
+5|Con ngủ vẫn ngồi ghế an toàn, đừng bế ra.|-|10|3|0.36
+6|Quê bạn đi mấy tiếng? Lưu lại để soạn đồ nhé!|-|8|6|0.9

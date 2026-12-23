@@ -1,0 +1,11 @@
+0|Con không ăn cơm,|-|14|8|0.05
+0|chưa chắc là biếng ăn đâu!|-|14|8|0.36
+1|Thử ghi lại mọi thứ con ăn trong một ngày.|Thử ghi lại mọi thứ con ăn trong 1 ngày.|10|0|0.36
+2|Mười giờ uống sữa. Mười rưỡi ăn bánh. Mười một giờ, nửa quả chuối.|10h uống sữa. 10h30 ăn bánh. 11h, nửa quả chuối.|10|0|0.12
+2|Mười một rưỡi ăn cơm, no là phải!|11h30 ăn cơm, no là phải!|10|3|0.36
+3|Nên thử để trống khoảng hai tiếng trước bữa chính, chỉ uống nước.|Nên thử để trống khoảng 2 tiếng trước bữa chính, chỉ uống nước.|10|0|0.36
+4|Bát nhỏ, xúc ít.|-|10|0|0.12
+4|Con ăn hết rồi xin thêm, dễ chịu hơn nhìn bát đầy.|-|10|3|0.36
+5|Nếu con sụt cân, mệt lả hoặc bỏ ăn kéo dài,|-|10|0|0.12
+5|thì đừng tự đoán, đưa con đi khám.|-|10|3|0.36
+6|Ghi thử một ngày xem, có khi bạn sẽ bất ngờ.|Ghi thử 1 ngày xem, có khi bạn sẽ bất ngờ.|8|6|0.9

@@ -1,0 +1,9 @@
+0|Được cho đồ cũ, mừng quá!|-|14|8|0.05
+0|Nhưng ba món này thì khoan nhận!|Nhưng 3 món này thì khoan nhận!|14|8|0.36
+1|Một, ghế ô tô không rõ đã từng va chạm hay chưa.|-|10|0|0.36
+2|Hai, mũ bảo hiểm cũ. Xốp bên trong có thể hỏng, mà nhìn ngoài không thấy.|-|10|0|0.36
+3|Ba, đồ chơi bong sơn, gãy cạnh,|-|10|0|0.12
+3|hoặc nắp pin mất ốc.|-|10|3|0.36
+4|Còn quần áo, sách bìa cứng, khối xếp to thì cứ xin.|-|10|0|0.36
+5|Giặt sạch, lau khô là dùng tốt. Con lớn nhanh lắm!|-|10|0|0.36
+6|Món xin được đáng giá nhất của nhà bạn là gì?|-|8|6|0.9

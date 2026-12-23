@@ -1,0 +1,11 @@
+0|Tại sao trời tối?|-|14|8|0.05
+0|Tại sao bố ngủ?|-|14|8|0.05
+0|Tại sao, lại tại sao?|-|14|8|0.36
+1|Nhiều khi con không cần đáp án. Con muốn nói chuyện tiếp với mình.|-|10|0|0.36
+2|Thử hỏi ngược lại: con nghĩ là tại sao?|-|10|0|0.12
+2|Rồi chờ con nói.|-|10|3|0.36
+3|Con bảo: tại mặt trời đi ngủ.|-|10|0|0.12
+3|Nghe hay hơn đáp án của mình!|-|10|3|0.36
+4|Muốn giải thích thì một câu ngắn thôi. Con muốn biết thêm sẽ hỏi tiếp.|Muốn giải thích thì 1 câu ngắn thôi. Con muốn biết thêm sẽ hỏi tiếp.|10|0|0.36
+5|Không biết thì nói: bố chưa biết, mai mình cùng tìm.|-|10|0|0.36
+6|Câu tại sao nào của con làm bạn đứng hình?|-|8|6|0.9

@@ -1,0 +1,11 @@
+0|Tưởng là dạy con,|-|14|8|0.05
+0|hóa ra mình mới phải sửa!|-|14|8|0.36
+1|Ba thói quen này, sửa được là nhà êm hẳn.|3 thói quen này, sửa được là nhà êm hẳn.|10|0|0.36
+2|Một, bớt hỏi có không, cho con hai lựa chọn.|1. Bớt hỏi “có không?”, cho con 2 lựa chọn.|10|0|0.36
+3|Hai, chờ năm giây trước khi làm hộ con.|2. Chờ 5 giây trước khi làm hộ con.|10|0|0.36
+4|Ba, úp điện thoại xuống lúc ăn cơm.|3. Úp điện thoại xuống lúc ăn cơm.|10|0|0.12
+4|Con nhìn mình nhiều hơn mình tưởng.|-|10|3|0.36
+5|Tuần sau có: an toàn trong nhà,|-|10|0|0.12
+5|học nói,|-|10|3|0.12
+5|và đồ chơi theo tuổi.|-|10|0|0.36
+6|Bạn muốn xem gì trước? Bình luận một từ thôi cũng được.|Bạn muốn xem gì trước? Bình luận 1 từ thôi cũng được.|8|6|0.9

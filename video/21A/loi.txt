@@ -1,0 +1,9 @@
+0|Cốc trà pha lúc tám giờ,|Cốc trà pha lúc 8 giờ,|14|8|0.05
+0|giờ nguội ngắt rồi!|-|14|8|0.36
+1|Trong danh sách việc mỗi ngày, người chăm con thường quên tên mình.|-|10|0|0.36
+2|Thử chia ca: mỗi người hai mươi phút mỗi ngày, không ai được gọi.|Thử chia ca: mỗi người 20 phút mỗi ngày, không ai được gọi.|10|0|0.36
+3|Nhờ thì nhờ cụ thể. Đừng nói: giúp em đi.|Nhờ thì nhờ cụ thể. Đừng nói: “Giúp em đi.”|10|0|0.12
+3|Hãy nói: anh tắm cho con lúc bảy giờ nhé!|Hãy nói: “Anh tắm cho con lúc 7 giờ nhé!”|10|3|0.36
+4|Nếu buồn, kiệt sức kéo dài, hãy nói với người thân và đi gặp bác sĩ.|-|10|0|0.12
+4|Đó không phải là yếu đuối.|-|10|3|0.36
+5|Hôm nay bạn đã uống cốc nước nào còn nóng chưa?|-|8|6|0.9

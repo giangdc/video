@@ -1,0 +1,11 @@
+0|Tắt đèn đi.|-|14|8|0.05
+0|Rạp phim nhà mình mở cửa!|-|14|8|0.36
+1|Chỉ cần chiếu đèn pin lên tường.|-|10|0|0.36
+2|Hai bàn tay đan vào là con chim.|2 bàn tay đan vào là con chim.|10|0|0.12
+2|Khép ngón lại là con chó.|-|10|3|0.36
+3|Đưa gấu lại gần đèn, bóng to ra.|-|10|0|0.12
+3|Đưa ra xa, bóng nhỏ lại.|-|10|3|0.36
+4|Hoặc rọi một chấm sáng, cho con đuổi theo.|Hoặc rọi 1 chấm sáng, cho con đuổi theo.|10|0|0.36
+5|Không rọi vào mắt.|-|10|0|0.12
+5|Chọn đèn có nắp pin bắt vít, vì nuốt pin nhỏ rất nguy hiểm.|-|10|3|0.36
+6|Tối nay nhà bạn chiếu phim gì?|-|8|6|0.9

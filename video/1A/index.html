@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1A · Nuôi con 2 tuổi rưỡi</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<script type="module">
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { TAU, clamp, lerp, smoothstep, Easing, createRng } from "/core/runtime/motion.js";
+import { DUR, CUES } from "./cues.js";
+
+const { sin, cos, PI, abs, min, max, floor } = Math;
+const S = [0, 1, 2, 3, 4, 5].map((s) => CUES.filter((c) => c.s === s));
+const T = S.map((c) => c[0].start);                 // luc bat dau moi canh
+T[0] = 0; for (let i = 1; i < 6; i++) T[i] -= .16;
+const E = T.slice(1).concat(DUR);
+const cue = (s, i) => S[s][i].start;
+const FLIP = .30, LAND = .62;                       // bat up xuong ngay trong giay dau
+const ev = [[LAND - .22, "whoosh", .5], [LAND, "stamp", .9]];
+for (let i = 1; i < 6; i++) ev.push([T[i] - .05, "whoosh", .35]);
+ev.push([cue(2, 0) + .1, "pop", .5], [cue(2, 1) + .1, "pop", .5], [cue(2, 2), "click", .6],
+  [cue(3, 1), "pop", .6], [cue(3, 2), "pop", .6], [cue(3, 3), "pop", .6], [cue(4, 0) + .75, "marker", .8],
+  [cue(4, 2), "pop", .4], [cue(4, 3), "pop", .4], [cue(5, 0) + .1, "pop", .7]);
+
+const st = new ExplainerStage({
+  id: "tiktok-1a", title: "Nuôi con 2 tuổi rưỡi", aspect: "9:16", duration: DUR, fps: 30, bg: "#FFE9C9", bgm: "none",
+  events: ev.sort((a, b) => a[0] - b[0]).map(([t, sfx, gain]) => ({ t, sfx, gain })), captions: CUES,
+});
+const c = st.ctx, FONT = '"Noto Sans", sans-serif', INK = "#33231C";
+const SKIN = "#F6CDA8", DAD = "#E9B88E", HAIR = "#3B2820";
+const pop = (t, t0, d = .38) => t < t0 ? 0 : Easing.easeOutBack ? Easing.easeOutBack(clamp((t - t0) / d)) : smoothstep(0, 1, (t - t0) / d);
+const at = (x, y, s, r, f) => { c.save(); c.translate(x, y); c.rotate(r || 0); c.scale(s, s); f(); c.restore(); };
+const rr = (x, y, w, h, r, fill, stroke, lw = 6) => { c.beginPath(); c.roundRect(x, y, w, h, r); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } };
+const el = (x, y, a, b, fill, stroke, lw = 6, r = 0) => { c.beginPath(); c.ellipse(x, y, a, b, r, 0, TAU); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } };
+const line = (p, w, col) => { c.beginPath(); p.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.lineWidth = w; c.strokeStyle = col; c.lineCap = c.lineJoin = "round"; c.stroke(); };
+const curve = (x0, y0, x1, y1, x2, y2, w, col) => { c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo(x1, y1, x2, y2); c.lineWidth = w; c.strokeStyle = col; c.lineCap = "round"; c.stroke(); };
+const txt = (s, x, y, size, o = {}) => st.drawText(s, x, y, { size, weight: 900, family: FONT, color: INK, align: "center", baseline: "middle", maxWidth: 900, ...o });
+// chu co vien trang day, doc ro tren moi nen
+const big = (s, x, y, size, o = {}) => txt(s, x, y, size, { strokeColor: "#FFFFFF", strokeWidth: size * .2, ...o });
+
+/* ── Be (hinh ve, khong phai chan dung that) ── */
+function kid(x, y, s, t, { mood = "smile", armL = [-120, 90], armR = [120, 90], lookX = 0, lookY = 0, tilt = 0, sleep = false, body = "#4FB6A8" } = {}) {
+  at(x, y, s, tilt, () => {
+    rr(-95, 95, 190, 210, 70, body); rr(-95, 175, 190, 26, 0, "#FFFFFF66");
+    curve(-80, 135, -120, 130, armL[0], armL[1], 44, body); el(armL[0], armL[1], 27, 27, SKIN);
+    curve(80, 135, 120, 130, armR[0], armR[1], 44, body); el(armR[0], armR[1], 27, 27, SKIN);
+    el(-128, 8, 24, 28, SKIN); el(128, 8, 24, 28, SKIN);
+    el(0, 0, 132, 122, SKIN);
+    c.beginPath(); c.moveTo(-133, -8); c.bezierCurveTo(-140, -150, 140, -150, 133, -8); c.quadraticCurveTo(95, -72, 20, -62); c.quadraticCurveTo(-70, -52, -133, -8); c.fillStyle = HAIR; c.fill();
+    curve(0, -118, 6, -150, 32, -152, 13, HAIR);
+    const bl = sleep || (t % 2.9) > 2.78;
+    for (const q of [-48, 48]) bl ? curve(q - 17, 16, q, 29, q + 17, 16, 8, INK) : (el(q + lookX, 14 + lookY, 14, 17, INK), el(q + lookX + 5, 8 + lookY, 5, 5, "#fff"));
+    el(-82, 48, 23, 15, "#F58A7A66"); el(82, 48, 23, 15, "#F58A7A66");
+    if (mood === "smile") curve(-26, 54, 0, 82, 26, 54, 8, INK);
+    if (mood === "grin") { c.beginPath(); c.moveTo(-36, 50); c.quadraticCurveTo(0, 104, 36, 50); c.closePath(); c.fillStyle = "#9B3340"; c.fill(); rr(-20, 50, 40, 11, 4, "#fff"); }
+    if (mood === "o") el(0, 64, 13, 17, "#9B3340");
+    if (mood === "flat") line([[-20, 62], [20, 58]], 8, INK);
+    if (!sleep && mood === "grin") { curve(-66, -22, -48, -32, -30, -20, 8, HAIR); curve(30, -20, 48, -32, 66, -22, 8, HAIR); }
+  });
+}
+/* ── Bo (hinh ve) ── */
+function dad(x, y, s, t, { mood = "tired", tilt = 0, eye = 0 } = {}) {
+  at(x, y, s, tilt, () => {
+    rr(-150, 135, 300, 330, 90, "#3F6FB5"); rr(-36, 95, 72, 80, 26, DAD);
+    el(-128, 12, 22, 30, DAD); el(128, 12, 22, 30, DAD); rr(-126, -125, 252, 262, 112, DAD);
+    c.beginPath(); c.moveTo(-130, -18); c.bezierCurveTo(-150, -175, 150, -175, 130, -18); c.quadraticCurveTo(112, -78, 40, -80); c.lineTo(-60, -66); c.quadraticCurveTo(-112, -60, -130, -18); c.fillStyle = "#231A17"; c.fill();
+    const bl = (t % 3.3) > 3.18;
+    for (const q of [-50, 50]) { bl ? line([[q - 15, 12], [q + 15, 12]], 7, INK) : el(q + eye, 12, 12, 14, INK); if (mood === "tired") curve(q - 20, 34, q, 44, q + 20, 34, 5, "#B9835C"); }
+    const b = mood === "tired" ? 9 : 0; line([[-74, -20 + b], [-30, -28 - b / 2]], 10, "#231A17"); line([[30, -28 - b / 2], [74, -20 + b]], 10, "#231A17");
+    curve(-6, 24, 8, 46, -6, 50, 6, "#B9835C");
+    mood === "tired" ? line([[-24, 84], [24, 80]], 8, INK) : curve(-34, 72, 0, 104, 34, 72, 8, INK);
+  });
+}
+function bowl(x, y, s, r, full) {
+  at(x, y, s, r, () => {
+    if (full) { c.beginPath(); c.moveTo(-135, -48); c.bezierCurveTo(-110, -150, 110, -150, 135, -48); c.fillStyle = "#FFFDF6"; c.fill(); for (let i = 0; i < 16; i++) el(-95 + (i % 8) * 27, -62 - (i > 7 ? 32 : 0) - (i % 3) * 5, 10, 5, "#E9E0CC", null, 0, i); }
+    c.beginPath(); c.moveTo(-160, -50); c.lineTo(160, -50); c.bezierCurveTo(150, 60, 90, 92, 55, 95); c.lineTo(-55, 95); c.bezierCurveTo(-90, 92, -150, 60, -160, -50); c.closePath(); c.fillStyle = "#F2654A"; c.fill();
+    rr(-168, -64, 336, 28, 14, "#FF8368"); rr(-60, 88, 120, 20, 8, "#CF4A33");
+    for (const q of [-80, 0, 80]) el(q, 15, 17, 17, "#FFE3A8");
+  });
+}
+const RG = createRng(12), RICE = Array.from({ length: 70 }, () => [RG() * 2 - 1, RG(), RG(), RG()]);
+const bg = (a, b) => { const g = c.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, a); g.addColorStop(1, b); c.fillStyle = g; c.fillRect(-300, -300, 1680, 2520); };
+const table = (y, top, side) => { c.fillStyle = top; c.fillRect(-300, y, 1680, 60); c.fillStyle = side; c.fillRect(-300, y + 60, 1680, 1200); };
+
+/* ── Canh 0: bat com up xuong ban ── */
+function s0(t) {
+  bg("#FFD98F", "#FFB870");
+  const k = clamp((t - FLIP) / (LAND - FLIP)), hit = t >= LAND, h = hit ? t - LAND : 0;
+  rr(610, 690, 330, 300, 26, "#FFF3D9"); rr(638, 718, 274, 244, 14, "#9ED3EC"); line([[775, 718], [775, 962]], 12, "#FFF3D9"); line([[638, 840], [912, 840]], 12, "#FFF3D9");
+  const by = lerp(870, 1212, k * k), bx = 540 + sin(k * PI) * 30;
+  kid(540, 860 + (hit ? -14 * abs(sin(h * 7)) * Math.exp(-h * 1.6) : 0), 1.35, t, { mood: hit ? "grin" : "o", lookY: hit ? 2 : -7, lookX: h > 1.6 ? 6 : 0, armL: [lerp(-120, -108, k), lerp(-10, 208, k)], armR: [lerp(120, 108, k), lerp(-10, 208, k)] });
+  table(1290, "#B9713F", "#9A5830");
+  // com bay ra khi bat cham ban
+  if (hit) for (const [a, b, d, e] of RICE) { const u = h * 1.15, vx = a * (330 + d * 330), y = 1275 - (260 + b * 620) * u + 1500 * u * u, land = 1300 + e * 210; el(540 + vx * min(u, (260 + b * 620 + 40) / 1500 + .08), min(y, land), 13, 7, "#FFFDF6", "#E4D6BC", 2, d * 6 + (y < land ? h * 9 : 0)); }
+  if (hit) { const sq = Math.exp(-h * 9) * .16; c.save(); c.translate(540, 1300); c.scale(1 + sq, 1 - sq); bowl(0, -96, 1.15, PI, false); c.restore(); } else bowl(bx, by, 1.15, PI * Easing.easeOutCubic(k), k < .55);
+  if (hit && h < .4) for (let i = 0; i < 9; i++) { const a = PI + i / 8 * PI, r0 = 235 + h * 240; line([[540 + cos(a) * r0, 1270 + sin(a) * r0 * .7], [540 + cos(a) * (r0 + 75 * (1 - h / .4)), 1270 + sin(a) * (r0 + 75 * (1 - h / .4)) * .7]], 14, "#FFFFFF"); }
+  // chu co san tu khung hinh dau tien
+  const z = 1 + .05 * Math.exp(-t * 8);
+  at(540, 0, z, 0, () => { big("Nuôi con 2 tuổi rưỡi:", 0, 330, 84); big("ngày nào cũng", 0, 450, 104, { color: "#D8402A" }); big("như NGÀY ĐẦU", 0, 572, 112, { color: "#D8402A" }); });
+}
+/* ── Canh 1: ngay dau di lam ── */
+function s1(t) {
+  const u = t - T[1]; bg("#BFE6F5", "#E8F6EE");
+  dad(350, 800 + sin(t * 3) * 5, 1.12, t, { mood: "tired", eye: 7, tilt: sin(t * 2) * .02 });
+  // day deo the nhan vien
+  line([[300, 985], [350, 1130], [400, 985]], 10, "#F2C230");
+  at(350, 1185, pop(t, T[1] + .5), sin(t * 3) * .05, () => { rr(-150, -70, 300, 170, 20, "#fff", INK, 6); rr(-150, -70, 300, 46, 20, "#F2654A"); txt("NHÂN VIÊN MỚI", 0, -46, 27, { color: "#fff" }); txt("LÀM BỐ", 0, 30, 54); });
+  kid(775, 1040 + abs(sin(t * 5)) * -14, .98, t, { mood: "grin", lookX: -7, armL: [-165, 40 + sin(t * 9) * 14], body: "#F2A33A" }); table(1310, "#8FC7A0", "#76B58A");
+  big("Con mình hai tuổi rưỡi,", 540, 330, 72); 
+  if (u > .2) { const p = pop(t, cue(1, 1)); if (p > 0) at(540, 465, p, 0, () => big("mình vẫn như lính mới", 0, 0, 82, { color: "#2D63B0" })); }
+}
+/* ── Canh 2: 8 ruoi ngu ngoan / 11 gio van doc truyen ── */
+function clock(x, y, s, hr, mi) { at(x, y, s, 0, () => { el(0, 0, 118, 118, "#FFFDF6", INK, 12); for (let i = 0; i < 12; i++) { const a = i * TAU / 12; line([[sin(a) * 90, -cos(a) * 90], [sin(a) * 100, -cos(a) * 100]], 7, INK); } const m = mi / 60 * TAU, h = (hr + mi / 60) / 12 * TAU; line([[0, 0], [sin(h) * 50, -cos(h) * 50]], 13, INK); line([[0, 0], [sin(m) * 78, -cos(m) * 78]], 8, "#D8402A"); el(0, 0, 10, 10, INK); }); }
+function s2(t) {
+  const flip = cue(2, 2), late = t >= flip, k = smoothstep(flip - .25, flip + .2, t);
+  bg("#22305F", "#3D4C8C");
+  for (let i = 0; i < 26; i++) { const [a, b, d] = RICE[i]; el(540 + a * 520, 180 + b * 640, 3 + d * 4, 3 + d * 4, `rgba(255,240,190,${.4 + .5 * abs(sin(t * 2 + i))})`); }
+  if (late) { const g = c.createRadialGradient(850, 900, 20, 850, 900, 620); g.addColorStop(0, "#FFD97AAA"); g.addColorStop(1, "#FFD97A00"); c.fillStyle = g; c.fillRect(0, 300, 1080, 1300); }
+  clock(540, 655, 1.05, lerp(8, 11, k), lerp(30, 0, k));
+  // giuong
+  rr(110, 1000, 54, 440, 20, "#8A5A3C"); rr(916, 1100, 54, 340, 20, "#8A5A3C"); rr(140, 1250, 800, 120, 26, "#F7F1E4"); rr(180, 1175, 250, 100, 44, "#FFFFFF");
+  if (!late) {
+    at(310, 1165, .78, -.12, () => kid(0, 0, 1, t, { sleep: true, mood: "smile" }));
+    rr(330, 1160 + sin(t * 2.4) * 6, 600, 200, 60, "#6FB6E8"); for (let i = 0; i < 4; i++) el(430 + i * 125, 1250 + sin(t * 2.4) * 6, 20, 20, "#FFFFFF88");
+    for (let i = 0; i < 3; i++) { const u = (t * .7 + i / 3) % 1; txt("z", 440 + u * 120 + i * 10, 1080 - u * 190, 50 + u * 50, { color: "#FFFFFF", alpha: sin(u * PI), decorative: true }); }
+  } else {
+    const j = abs(sin((t - flip) * 6.5)) * 40;
+    rr(330, 1235, 600, 125, 50, "#6FB6E8");
+    kid(520, 985 - j, .92, t, { mood: "grin", armL: [-70, 215], armR: [70, 215], lookY: 3, body: "#F2A33A" });
+    at(520, 1185 - j, 1, sin(t * 7) * .03, () => { rr(-175, -62, 172, 130, 12, "#F2654A"); rr(3, -62, 172, 130, 12, "#F2654A"); rr(-163, -54, 158, 112, 6, "#FFFDF6"); rr(5, -54, 158, 112, 6, "#FFFDF6"); el(-85, 0, 32, 32, "#8FC7A0"); for (let i = 0; i < 4; i++) line([[28, -28 + i * 22], [138 - (i % 2) * 30, -28 + i * 22]], 7, "#C9BFA9"); });
+  }
+  const a = pop(t, cue(2, 1)), b = pop(t, flip);
+  if (!late) { big("Ăn đã vậy, ngủ cũng thế", 540, 330, 68); if (a > 0) at(540, 455, a, 0, () => big("Hôm nay 8 rưỡi: ngủ", 0, 0, 80, { color: "#2D63B0" })); }
+  else at(540, 390, b, 0, () => { big("Mai 11 giờ:", 0, -55, 96, { color: "#D8402A" }); big("“đọc nữa đi!”", 0, 70, 104, { color: "#D8402A" }); });
+}
+/* ── Canh 3: so tay ghi 3 thu ── */
+function icon(k) {
+  if (k === 0) { el(0, -18, 34, 32, SKIN); c.beginPath(); c.arc(0, -24, 35, PI, TAU); c.fillStyle = HAIR; c.fill(); rr(-32, 14, 64, 44, 20, "#4FB6A8"); el(-12, -14, 4, 5, INK); el(12, -14, 4, 5, INK); curve(-9, -2, 0, 7, 9, -2, 4, INK); }
+  if (k === 1) { rr(-50, 6, 46, 46, 8, "#F2654A"); rr(4, 6, 46, 46, 8, "#4C8FD6"); rr(-23, -44, 46, 46, 8, "#F2C230"); }
+  if (k === 2) { c.beginPath(); c.moveTo(-44, -14); c.lineTo(44, -14); c.lineTo(36, 54); c.lineTo(-36, 54); c.closePath(); c.fillStyle = "#8C6BD1"; c.fill(); curve(-22, -14, 0, -78, 22, -14, 9, "#5E429E"); }
+}
+function s3(t) {
+  bg("#F9C6B4", "#F6A894"); table(1500, "#B9713F", "#9A5830");
+  at(540, 985, 1, -.015 + sin(t * 1.3) * .006, () => {
+    rr(-428, -458, 880, 950, 34, "#00000022"); rr(-440, -470, 880, 950, 34, "#FFFDF6");
+    for (let i = 0; i < 9; i++) { el(-360 + i * 90, -440, 13, 13, "#E5B9A9"); rr(-366 + i * 90, -505, 12, 72, 6, "#7D7D86"); }
+    txt("Sổ tay nuôi con", 0, -345, 66, { color: "#D8402A" }); line([[-240, -290], [240, -290]], 8, "#F2C230");
+    [["Chuyện nuôi con", 1], ["Trò chơi ở nhà", 2], ["Đồ nào đáng tiền", 3]].forEach(([s, i], n) => {
+      const y = -165 + n * 205, p = pop(t, cue(3, i)); line([[-380, y + 100], [380, y + 100]], 3, "#EADFCB");
+      rr(-385, y - 62, 124, 124, 26, "#F6EEDD"); if (p > 0) { at(-323, y, p, 0, () => icon(n)); const w = clamp((t - cue(3, i)) / .5);
+        c.save(); c.beginPath(); c.rect(-235, y - 70, 650 * w, 140); c.clip(); txt(s, -225, y, 64, { align: "left", maxWidth: 630 }); c.restore();
+        if (w > 0 && w < 1) at(-225 + 600 * w, y + 10, 1, .5, () => { rr(-11, -170, 22, 150, 6, "#F2C230"); c.beginPath(); c.moveTo(-11, -20); c.lineTo(11, -20); c.lineTo(0, 8); c.fillStyle = INK; c.fill(); }); }
+    });
+  });
+  big("Kênh này ghi lại 3 thứ", 540, 330, 76);
+}
+/* ── Canh 4: khong phai chuyen gia ── */
+function s4(t) {
+  bg("#CDEBDD", "#A7DAC4");
+  dad(540, 1000, 1.12, t, { mood: "smile", tilt: sin(t * 2.2) * .025 }); table(1400, "#5BA98A", "#4C9478");
+  const k = clamp((t - cue(4, 0) - .7) / .3), a = pop(t, cue(4, 2)), b = pop(t, cue(4, 3));
+  at(540, 440, 1, -.03, () => { rr(-360, -100, 720, 200, 30, "#FFFDF6", INK, 9); txt("CHUYÊN GIA", 0, 4, 104, { maxWidth: 660 }); if (k > 0) line([[-390, 70], [-390 + 780 * k, 70 - 140 * k]], 24, "#E0341F"); });
+  if (a > 0) at(275, 1300, a, -.04, () => { rr(-205, -75, 410, 150, 30, "#fff", INK, 7); txt("Nói rõ nguồn", 0, 2, 54, { maxWidth: 370 }); });
+  if (b > 0) at(790, 1300, b, .04, () => { rr(-205, -75, 410, 150, 30, "#fff", INK, 7); txt("Hỏi bác sĩ", 0, 2, 54, { color: "#D8402A" }); });
+}
+/* ── Canh 5: hoi nguoi xem ── */
+function s5(t) {
+  bg("#FFE08A", "#FFC05C");
+  [[215, .62, "#4C8FD6"], [530, .95, "#4FB6A8"], [870, .76, "#F2654A"]].forEach(([x, s, b], i) => kid(x, 1450 - 300 * s - abs(sin(t * 5 + i * .9)) * 28, s, t + i, { mood: i === 1 ? "grin" : "smile", body: b, armL: [-150, 10 + sin(t * 8 + i) * 25], armR: [150, 10 - sin(t * 8 + i) * 25] }));
+  table(1420, "#F2A33A", "#E08F27");
+  const p = pop(t, cue(5, 0) + .05), q = pop(t, cue(5, 1));
+  if (p > 0) at(540, 0, p, 0, () => { big("Bé nhà bạn", 0, 350, 108); big("mấy tuổi rồi?", 0, 490, 124, { color: "#D8402A" }); });
+  if (q > 0) at(540, 690 + sin(t * 6) * 9, q, 0, () => { rr(-340, -65, 680, 130, 65, "#fff", INK, 8); txt("Bình luận cho mình nhé", 0, 2, 52); });
+}
+const SC = [s0, s1, s2, s3, s4, s5];
+function caption(t) {
+  const q = CUES.find((k) => t >= k.start - .04 && t < k.end + .1); if (!q || q.s === 0 && t < .05) return;
+  c.font = `900 50px ${FONT}`; const w = q.text.split(" "), L = [""];
+  for (const x of w) { const n = (L[L.length - 1] + " " + x).trim(); c.measureText(n).width > 760 ? L.push(x) : L[L.length - 1] = n; }
+  const W = max(...L.map((l) => c.measureText(l).width)) + 64, H = L.length * 66 + 34, y = 1555;
+  rr(500 - W / 2, y - H / 2, W, H, 26, "#1E1512E6"); L.forEach((l, i) => txt(l, 500, y + (i - (L.length - 1) / 2) * 66, 50, { color: "#FFFFFF", role: "caption" }));
+}
+function render(t) {
+  let i = 0; while (i < 5 && t >= T[i + 1]) i++;
+  const u = t - T[i], left = E[i] - t, sh = i === 0 && t > LAND ? 22 * Math.exp(-(t - LAND) * 9) : 0;
+  // giay dau: may day nhe vao; cac canh sau: truot nhanh tu phai
+  const inn = i ? 1 - Easing.easeOutCubic(clamp(u / .22)) : 0;
+  c.fillStyle = "#FFE9C9"; c.fillRect(0, 0, 1080, 1920);
+  if (inn > 0) { c.save(); c.translate(-1080 * (1 - inn), 0); SC[i - 1](T[i] - .001); c.restore(); }
+  c.save(); c.translate(1080 * inn, 0); c.beginPath(); c.rect(0, 0, 1080, 1920); c.clip();
+  st.useCamera({ zoom: 1 + min(.03, u * .008), shake: sh, t }, () => SC[i](t)); c.restore();
+  caption(t);
+}
+document.fonts.ready.then(() => st.start(render));
+</script>
+</body>
+</html>

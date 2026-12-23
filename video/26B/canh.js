@@ -1,0 +1,19 @@
+import { INK, at, chay, clamp, curve, dad, el, kid, line, rr } from "../chung.js";
+import { bear, noi, tick } from "../do-vat.js";
+import { GRE, RED, TIM, gach, giuong, nhun, phong, sao, td, tim } from "../bo.js";
+import { dau2, denpin } from "../bo2.js";
+import { DUR, CUES } from "./cues.js";
+const { sin, cos, PI, abs, min, max, floor } = Math;
+const { T, cue, b, p } = dau2("26b", "Trò bác sĩ", DUR, CUES, (q) => [[.05, "stamp", .8], [q(0, 1) + .3, "glitch", .7], [q(6, 0) + .5, "chime", .7]]);
+const O = "#F2A33A";
+const ong = (x0, y0, x1, y1) => { curve(x0, y0, (x0 + x1) / 2, max(y0, y1) + 130, x1, y1, 16, "#5B6670"); el(x1, y1, 38, 38, "#9AA9B5", "#5B6670", 8); };
+const kim = (x, y, s, r) => at(x, y, s, r, () => { line([[0, 0], [0, -90]], 7, "#8FA0AC"); rr(-34, -290, 68, 200, 12, "#FFFFFFCC", "#8FA0AC", 7); rr(-26, -200, 52, 105, 8, "#7CC8F0"); rr(-10, -350, 20, 70, 6, "#8FA0AC"); rr(-40, -368, 80, 24, 10, "#8FA0AC"); });
+const run = (t, a = 1) => sin(t * 34) * 7 * a;
+function s0(t) { const v = b(t, 0); phong("gach", 1400); bear(480 + run(t), 1130, 1.5, { mood: "buon" }); kim(900 - 60 * clamp(t), 1010, 1.1, -.9); td("ĐỪNG HỨA", v ? "“KHÔNG ĐAU ĐÂU”" : "với con câu này", { ca: RED, cb: INK, sa: 158, sb: v ? 98 : 96 }); if (v) line([[130, 500], [950, 480]], 18, RED); }
+function s1(t) { phong("lam", 1400, () => kid(250, 1070, .95, t, { mood: "smile", body: "#FFFFFF", lookX: 7, armR: [170, 60] })); at(660, 1400, .82, 0, () => giuong(0, 0, 1)); at(620, 1150, 1, 0, () => bear(0, -20, .85, { mood: "buon" })); rr(470, 1190, 420, 140, 50, "#7CC8F0"); td("CHƠI BÁC SĨ", "trước vài ngày", { ca: RED, cb: INK, sa: 138, sb: 104 }); noi("“Đau bụng...”", 720, 760, 520, p(t, 1, 0, 1.4), { size: 78, h: 140 }); }
+function s2(t) { const i = b(t, 2, 2) ? 2 : b(t, 2) ? 1 : 0; phong("luc", 1400, () => kid(230, 1090, .95, t, { mood: "smile", body: "#FFFFFF", lookX: 7, armR: [150, 40] })); bear(690, 1100, 1.55); if (i === 0) { ong(270, 1160, 690, 1340); tim(690, 1200, 1 + .15 * sin(t * 10)); } if (i === 1) { denpin(500, 960, .8, 1.35, 0); el(585, 995, 60, 60, "#FFF3B0AA"); } if (i === 2) { el(690, 1160, 56, 44 + 12 * sin(t * 6), "#9B3340"); noi("“A...!”", 830, 800, 320, p(t, 2, 2, .3), { size: 90, h: 140, col: RED }); } td(["NGHE TIM", "SOI TAI", "HÁ MIỆNG"][i], null, { sa: 160, ca: RED }); }
+function s3(t) { phong("tim", 1400, () => kid(t > T[3] + 1.8 ? 420 : 270, 1100, 1.02, t, { mood: "smile", body: O, lookX: 7, armR: [180, 60] })); bear(740 + run(t, t > T[3] + 2 ? .2 : 1), 1160, 1.1, { mood: t > T[3] + 2 ? "vui" : "buon" }); td("“EM SỢ!”", "con dỗ gấu ra sao?", { ca: RED, cb: INK, sa: 166, sb: 88 }); noi("“Có tớ đây!”", 380, 740, 540, p(t, 3, 0, 1.9), { size: 80, h: 140 }); }
+function s4(t) { const v = b(t, 4); phong("cam", 1400, () => { dad(330, 990, .95, t, { mood: "smile", eye: 5 }); kid(v ? 650 : 780, 1110, 1, t, { mood: "smile", body: O, lookX: -6 }); }); td("NÓI THẬT:", null, { ca: INK, sa: 146 }); if (v) noi(["“HƠI ĐAU một chút,", "nhanh thôi, BỐ ÔM CON.”"], 500, 630, 880, p(t, 4, 1), { size: 78, h: 260, col: GRE }); else tick(880, 700, 1.9 * p(t, 4, 0, .5)); }
+function s5(t) { const v = b(t, 5); phong("gach", 1400, () => kid(540, 1100, 1.1, t, { mood: "o", body: O, armL: [-60, 70], armR: [60, 70] })); td(v ? "DỌA 1 LẦN" : "ĐỪNG DỌA", v ? "SỢ CẢ NĂM" : null, { ca: v ? INK : RED, sa: 152, sb: 146 }); if (!v) { noi(["“Hư là", "bác sĩ TIÊM!”"], 540, 700, 700, p(t, 5, 0, .5), { size: 92, h: 270 }); line([[230, 780], [850, 620]], 20, RED); } else { kim(870, 1080, 1, .4); kim(210, 1080, 1, -.4); } }
+function s6(t) { phong("vang", 1430, () => kid(270, 1110, 1, t, { mood: "grin", body: O, lookX: 6, armR: [165, nhun(t, 20, 9)] })); bear(740, 1130, 1.4); at(740, 1290, p(t, 6, 0, .5), 0, () => sao(0, 0, 2)); td("GẤU KHỎE RỒI!", "MAI TỚI LƯỢT CON", { sb: 96, sa: 122, ca: GRE, t, t0: T[6] + 1.6 }); }
+chay([s0, s1, s2, s3, s4, s5, s6], T, CUES, .05);

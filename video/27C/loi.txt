@@ -1,0 +1,10 @@
+0|Mặc đúng năm phút,|Mặc đúng 5 phút,|14|8|0.05
+0|con khóc đòi cởi ra!|-|14|8|0.36
+1|Lộn trái ra, sờ đường may với chỗ thêu.|-|10|0|0.12
+1|Ráp tay mình thì con ngứa.|-|10|3|0.36
+2|Hạt đính, cúc lỏng thì tránh, giật ra là dễ hóc.|-|10|0|0.12
+2|Dây rút ở cổ cũng tránh.|-|10|3|0.36
+3|Có dễ đi vệ sinh, thay bỉm không? Cởi mất năm phút là không kịp đâu.|Có dễ đi vệ sinh, thay bỉm không? Cởi mất 5 phút là không kịp đâu.|10|0|0.36
+4|Cho con mặc thử trước Tết, đặt sớm để còn kịp đổi.|-|10|0|0.36
+5|Và mang theo một bộ cốt tông dự phòng.|Và mang theo 1 bộ cotton dự phòng.|10|0|0.36
+6|Con bạn chịu mặc đồ Tết được mấy phút?|-|8|6|0.9

@@ -1,0 +1,10 @@
+0|Thả quả cam vào nước:|-|14|8|0.05
+0|nổi hay chìm? Đoán nhanh nào!|-|14|8|0.36
+1|Nổi!|-|10|0|0.12
+1|Giờ bóc vỏ ra, thả lại xem.|-|10|3|0.36
+2|Thường là nó chìm! Vì lớp vỏ có nhiều bọt khí, giống cái áo phao.|-|10|0|0.36
+3|Kiếm thêm cái thìa, chiếc lá, củ khoai.|-|10|0|0.12
+3|Đoán trước, rồi mới thả.|-|10|3|0.36
+4|Thả xong, xếp thành hai nhóm: nổi, và chìm.|Thả xong, xếp thành 2 nhóm: nổi và chìm.|10|0|0.36
+5|Ngồi sát cạnh con suốt lúc chơi, xong là đổ nước ngay.|-|10|0|0.36
+6|Món nào làm con bạn bất ngờ nhất?|-|8|6|0.9

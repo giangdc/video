@@ -1,0 +1,10 @@
+0|Nhìn kỹ ba món này nhé.|Nhìn kỹ 3 món này nhé.|14|8|0.05
+0|Xoẹt! Món nào vừa biến mất?|-|14|8|0.36
+1|Là cái ô tô! Trò này rèn trí nhớ cho con, không tốn đồng nào.|-|10|0|0.36
+2|Đặt ba món quen lên khay, cùng con gọi tên từng món.|Đặt 3 món quen lên khay, cùng con gọi tên từng món.|10|0|0.36
+3|Phủ khăn, lén lấy đi một món.|Phủ khăn, lén lấy đi 1 món.|10|0|0.12
+3|Rồi mở ra: ai trốn mất rồi?|-|10|3|0.36
+4|Con bí thì gợi ý: nó màu đỏ, có bánh xe.|-|10|0|0.36
+5|Dễ quá thì thêm món thứ tư.|Dễ quá thì thêm món thứ 4.|10|0|0.12
+5|Rồi đổi vai, cho con giấu.|-|10|3|0.36
+6|Con bạn nhớ được mấy món? Tối nay thử nhé!|-|8|6|0.9

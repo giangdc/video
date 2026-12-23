@@ -1,0 +1,9 @@
+0|Đưa đồ chơi này sát tai bạn,|-|14|8|0.05
+0|rồi bấm thử. Chói không?|-|14|8|0.36
+1|Con hay áp đồ chơi vào sát mặt. Bạn thấy chói thì con cũng chói.|-|10|0|0.36
+2|Trước khi mua, tìm nút chỉnh âm lượng,|-|10|0|0.12
+2|và công tắc tắt hẳn.|-|10|3|0.36
+3|Lỡ mua rồi mà kêu to, dán băng dính dày lên lỗ loa cho dịu bớt.|-|10|0|0.36
+4|Nắp pin phải có ốc vít. Con mở được bằng tay thì không dùng.|-|10|0|0.36
+5|Mỗi lần để ra một món có nhạc thôi, còn lại là đồ không pin.|Mỗi lần để ra 1 món có nhạc thôi, còn lại là đồ không pin.|10|0|0.36
+6|Món nào kêu to đến mức bạn muốn giấu luôn?|-|8|6|0.9

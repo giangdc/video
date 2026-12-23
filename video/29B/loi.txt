@@ -1,0 +1,10 @@
+0|Hạt đỗ này|-|14|8|0.05
+0|khiến con muốn dậy sớm mỗi sáng!|-|14|8|0.36
+1|Cốc nhựa trong, bông ẩm, vài hạt đỗ.|-|10|0|0.12
+1|Người lớn cầm hạt, vì con dễ nhét vào mũi, vào miệng.|-|10|3|0.36
+2|Việc của con là xịt nước mỗi sáng. Một hai cái thôi, đừng ngập.|Việc của con là xịt nước mỗi sáng. 1-2 cái thôi, đừng ngập.|10|0|0.36
+3|Vài hôm sau rễ nhú,|-|10|0|0.12
+3|rồi tới mầm!|-|10|3|0.36
+4|Mỗi ngày kẻ một vạch, con thấy cây cao lên thật.|Mỗi ngày kẻ 1 vạch, con thấy cây cao lên thật.|10|0|0.36
+5|Cây héo cũng là bài học. Mình trồng lại cốc khác.|-|10|0|0.36
+6|Trồng từ hôm nay, để con có cây khoe ông bà nhé!|-|8|6|0.9

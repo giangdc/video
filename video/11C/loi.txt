@@ -1,0 +1,11 @@
+0|Xe phanh gấp,|-|14|8|0.05
+0|tay bạn không giữ nổi con đâu!|-|14|8|0.36
+1|Nhiều nhà vẫn bế con khi đi ô tô, vì nghĩ ôm chặt là đủ.|-|10|0|0.36
+2|Luật đã yêu cầu: trẻ dưới mười tuổi và thấp hơn một mét ba lăm|Luật đã yêu cầu: trẻ dưới 10 tuổi và thấp hơn 1,35 m|10|0|0.12
+2|phải có thiết bị an toàn phù hợp trên xe gia đình.|-|10|3|0.36
+3|Chọn ghế theo cân nặng và chiều cao ghi trên nhãn,|-|10|0|0.12
+3|đừng chỉ nhìn tuổi.|-|10|3|0.36
+4|Còn trong giới hạn của ghế, thì để con quay mặt về phía sau càng lâu càng tốt.|-|10|0|0.36
+5|Trước khi mua, xem xe có chốt lắp phù hợp không.|-|10|0|0.12
+5|Đừng mua ghế cũ không rõ đã va chạm chưa.|-|10|3|0.36
+6|Lưu lại trước chuyến đi tới nhé!|-|8|6|0.9

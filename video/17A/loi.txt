@@ -1,0 +1,11 @@
+0|Đừng đưa con quả nho|-|14|8|0.05
+0|còn nguyên như thế này!|-|14|8|0.36
+1|Nho tròn, trơn, dễ bít kín đường thở của trẻ nhỏ.|-|10|0|0.36
+2|Cắt nhỏ theo chiều dọc, bỏ hạt,|-|10|0|0.12
+2|đừng cắt khoanh tròn.|-|10|3|0.36
+3|Xúc xích cũng cắt dọc, rồi cắt nhỏ.|-|10|0|0.12
+3|Hạt cứng, bỏng ngô, kẹo cứng: viện nhi khoa Mỹ khuyên tránh tới ít nhất bốn tuổi.|Hạt cứng, bỏng ngô, kẹo cứng: tránh tới ít nhất 4 tuổi (theo AAP).|10|3|0.36
+4|Ngồi xuống mới ăn. Không vừa chạy vừa ăn.|-|10|0|0.36
+5|Và cả nhà nên học một buổi sơ cứu hóc dị vật.|-|10|0|0.12
+5|Xem video thôi chưa đủ.|Xem video thôi chưa đủ.|10|3|0.36
+6|Gửi video này cho người hay cho con ăn nhất nhà bạn.|-|8|6|0.9

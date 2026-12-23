@@ -1,0 +1,11 @@
+0|Lỡ quát con rồi,|-|14|8|0.05
+0|giờ phải làm gì?|-|14|8|0.36
+1|Khoan nói thêm. Uống cốc nước, cho người hạ xuống đã.|-|10|0|0.36
+2|Rồi quay lại, ngồi xuống ngang tầm con:|-|10|0|0.12
+2|lúc nãy bố nói to, làm con sợ. Bố xin lỗi.|“Lúc nãy bố nói to, làm con sợ. Bố xin lỗi.”|10|3|0.36
+3|Đừng thêm câu: nhưng tại con.|-|10|0|0.12
+3|Thêm vào là hết xin lỗi.|Thêm vào là hết xin lỗi.|10|3|0.36
+4|Quy định vẫn giữ nguyên: đồ ăn không được ném.|-|10|0|0.12
+4|Mình xin lỗi vì cách nói, không phải vì quy định.|-|10|3|0.36
+5|Tối nay bạn cũng lỡ quát?|-|10|0|0.12
+5|Bạn không phải người duy nhất đâu. Mai làm lại.|-|8|6|0.9

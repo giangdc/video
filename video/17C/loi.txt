@@ -1,0 +1,11 @@
+0|Đố bạn, dưới miếng giấy này|-|14|8|0.05
+0|có con gì?|-|14|8|0.36
+1|Con biết thừa là con mèo, mà lần nào mở ra cũng cười.|-|10|0|0.36
+2|Tuổi này nên chọn bìa cứng,|-|10|0|0.12
+2|góc tròn,|-|10|3|0.12
+2|miếng lật dày.|-|10|0|0.36
+3|Một trang một, hai câu thôi.|1 trang 1-2 câu thôi.|10|0|0.12
+3|Chữ dày đặc là đọc cho mình, không phải cho con.|-|10|3|0.36
+4|Miếng lật rồi sẽ rách. Dán băng dính trong, đọc tiếp.|-|10|0|0.36
+5|Mua sách thật nhé, sách lậu giấy mỏng, mực hay có mùi.|-|10|0|0.36
+6|Con bạn đang mê cuốn nào, mách mình với!|-|8|6|0.9

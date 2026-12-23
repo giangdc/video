@@ -1,0 +1,10 @@
+0|Lật một cái,|Lật 1 cái,|14|8|0.05
+0|con tự mặc xong áo khoác!|-|14|8|0.36
+1|Trải áo xuống sàn, mặt trong ngửa lên,|-|10|0|0.12
+1|cổ áo quay về phía chân con.|-|10|3|0.36
+2|Con cúi xuống, luồn hai tay vào hai ống.|Con cúi xuống, luồn 2 tay vào 2 ống.|10|0|0.12
+2|Giơ tay qua đầu, hấp một cái, áo tự vào người!|Giơ tay qua đầu, hấp 1 cái, áo tự vào người!|10|3|0.36
+3|Với quần thì chơi tàu vào hầm:|-|10|0|0.12
+3|chân này vào hầm này, chân kia vào hầm kia.|-|10|3|0.36
+4|Buổi sáng nhớ trừ hao mười phút, đang muộn thì ai cũng cáu.|Buổi sáng nhớ trừ hao 10 phút, đang muộn thì ai cũng cáu.|10|0|0.36
+5|Mặc lệch cũng kệ, tự mặc được là giỏi rồi!|-|8|6|0.9

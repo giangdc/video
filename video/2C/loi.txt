@@ -1,0 +1,13 @@
+0|Mua nhầm cái này,|-|12|8|0.05
+0|con dễ sợ luôn bồn cầu!|-|10|10|0.38
+1|Bô hay nắp thu nhỏ? Mỗi loại hợp với một kiểu nhà.|Bô hay nắp thu nhỏ? Mỗi loại hợp với 1 kiểu nhà.|10|2|0.35
+2|Bô thì chân con chạm đất, đỡ sợ,|-|10|0|0.08
+2|đặt đâu trong nhà cũng được.|-|10|0|0.15
+2|Đổi lại, mình phải đổ và rửa mỗi lần.|-|10|-3|0.35
+3|Nắp thu nhỏ thì sạch hơn,|-|10|0|0.08
+3|nhưng phải khít bồn, không trượt,|-|10|0|0.08
+3|và cần thêm bậc kê chân.|-|10|-3|0.35
+4|Con còn sợ độ cao thì thử bô trước.|-|10|0|0.12
+4|Con thích bắt chước người lớn thì thử nắp.|-|10|2|0.35
+5|Nhớ đo bồn cầu trước khi mua.|-|8|0|0.2
+5|Nhà bạn đội bô hay đội nắp?|-|8|6|0.9

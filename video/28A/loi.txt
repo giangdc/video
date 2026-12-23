@@ -1,0 +1,12 @@
+0|Mười một giờ đêm mùng hai,|11 giờ đêm mùng 2,|14|8|0.05
+0|con vẫn chưa ngủ!|-|14|8|0.36
+1|Tết mà giữ y nguyên lịch thì khó lắm.|-|10|0|0.12
+1|Chỉ cần giữ hai mốc.|Chỉ cần giữ 2 mốc.|10|3|0.36
+2|Một: ngủ trưa. Ở đâu cũng tìm chỗ yên cho con ngủ, kể cả ngắn hơn.|-|10|0|0.36
+3|Hai: ba việc cuối ngày.|Hai: 3 việc cuối ngày.|10|0|0.12
+3|Đánh răng,|-|10|3|0.12
+3|một cuốn sách,|1 cuốn sách,|10|0|0.12
+3|ôm.|-|10|3|0.36
+4|Mang theo chăn quen và cuốn sách quen, để chỗ lạ bớt lạ.|-|10|0|0.36
+5|Hết Tết thì kéo giờ ngủ về dần, mỗi ngày sớm hơn khoảng mười lăm phút.|Hết Tết thì kéo giờ ngủ về dần, mỗi ngày sớm hơn khoảng 15 phút.|10|0|0.36
+6|Vài hôm lệch giờ không hỏng con đâu. Tết mà, vui đã!|-|8|6|0.9

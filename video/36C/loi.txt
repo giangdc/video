@@ -1,0 +1,9 @@
+0|Con ngồi ăn cứ ngọ nguậy?|-|14|8|0.05
+0|Nhìn xuống chân con xem!|-|14|8|0.36
+1|Chân treo lơ lửng thì khó ngồi yên.|-|10|0|0.12
+1|Có chỗ đặt chân, con vững hơn hẳn.|-|10|3|0.36
+2|Ghế chưa có thì kê tạm cái hộp chắc chắn, không trượt.|-|10|0|0.36
+3|Mua mới thì xem đai: cài được ở hông, và giữa hai chân.|Mua mới thì xem đai: cài được ở hông, và giữa 2 chân.|10|0|0.36
+4|Lắc mạnh thử. Chân ghế càng rộng, càng khó đổ.|-|10|0|0.36
+5|Rồi nhìn các khe. Khe nào nhét được cơm, tối nào bạn cũng phải cạy!|-|10|0|0.36
+6|Cài đai rồi vẫn phải ngồi cạnh nhé. Con bạn ngồi yên mấy phút?|-|8|6|0.9

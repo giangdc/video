@@ -1,0 +1,11 @@
+0|Gội đầu cho con|-|14|8|0.05
+0|mà cả xóm tưởng có chuyện!|-|14|8|0.36
+1|Một, cho con giữ cái khăn khô che mắt.|1. Cho con giữ cái khăn khô che mắt.|10|0|0.36
+2|Hai, dán một hình lên trần nhà tắm:|2. Dán 1 hình lên trần nhà tắm:|10|0|0.12
+2|con cá đâu nào? Đầu tự ngửa ra.|“Con cá đâu nào?” Đầu tự ngửa ra.|10|3|0.36
+3|Ba, đổi vòi sen thành cốc nước,|3. Đổi vòi sen thành cốc nước,|10|0|0.12
+3|đếm một, hai, ba, mới đổ.|đếm 1, 2, 3 mới đổ.|10|3|0.36
+4|Bốn, cho con gội đầu cho búp bê trước.|4. Cho con gội đầu cho búp bê trước.|10|0|0.36
+5|Luôn thử nước trước,|-|10|0|0.12
+5|và không rời con, dù chỉ một phút.|và không rời con, dù chỉ 1 phút.|10|3|0.36
+6|Cách nào hợp với con bạn?|-|8|6|0.9

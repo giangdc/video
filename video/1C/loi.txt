@@ -1,0 +1,13 @@
+0|Khoan!|-|6|12|0.05
+0|Đừng bấm mua món đó cho con vội!|-|14|8|0.35
+1|Mình có năm câu tự hỏi trước khi mua đồ cho con.|Mình có 5 câu tự hỏi trước khi mua đồ cho con.|12|0|0.32
+2|Một, có đúng tuổi ghi trên nhãn không?|1. Có đúng tuổi ghi trên nhãn không?|10|2|0.15
+2|Hai, có mảnh nhỏ con nuốt được không?|2. Có mảnh nhỏ con nuốt được không?|10|0|0.32
+3|Ba, có dễ rửa không?|3. Có dễ rửa không?|8|2|0.12
+3|Đồ khó rửa thường sẽ nằm trong góc.|-|12|-2|0.32
+4|Bốn, một tuần con dùng được mấy lần?|4. Một tuần con dùng được mấy lần?|10|2|0.12
+4|Dưới hai lần thì mình thử mượn trước.|Dưới 2 lần thì mình thử mượn trước.|12|0|0.32
+5|Năm, ở nhà đã có thứ gì thay được chưa?|5. Ở nhà đã có thứ gì thay được chưa?|10|3|0.12
+5|Câu này cứu ví mình nhiều nhất.|-|10|2|0.35
+6|Bạn từng mua món nào cho con rồi hối hận?|-|10|5|0.15
+6|Kể mình nghe với.|-|6|3|0.9

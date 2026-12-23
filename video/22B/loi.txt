@@ -1,0 +1,12 @@
+0|Cả lớp trật tự!|-|14|8|0.05
+0|Cô giáo hai tuổi rưỡi đến rồi!|Cô giáo 2 tuổi rưỡi đến rồi!|14|8|0.36
+1|Xếp gấu bông thành hàng. Con làm cô giáo, gấu làm học sinh.|-|10|0|0.36
+2|Điểm danh: gấu nâu đâu? Dạ!|-|10|0|0.12
+2|Thỏ trắng đâu? Dạ!|-|10|3|0.36
+3|Rồi tới giờ ăn,|-|10|0|0.12
+3|giờ ngủ trưa,|-|10|3|0.12
+3|giờ bố mẹ đón, đúng như ở lớp.|-|10|0|0.36
+4|Cho bạn thỏ khóc nhớ mẹ, xem con dỗ thế nào.|-|10|0|0.12
+4|Đó thường là điều con muốn nghe.|-|10|3|0.36
+5|Kết thúc luôn là mẹ thỏ đến đón. Lần nào cũng đến.|-|10|0|0.36
+6|Chơi trước ngày đi học một hai tuần, con đỡ lạ nhé!|Chơi trước ngày đi học 1-2 tuần, con đỡ lạ nhé!|8|6|0.9

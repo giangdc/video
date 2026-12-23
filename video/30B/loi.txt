@@ -1,0 +1,13 @@
+0|Bố ơi, chơi gì bây giờ?|“Bố ơi, chơi gì bây giờ?”|14|8|0.05
+0|Lưu ngay bảng này!|-|14|8|0.36
+1|Trời mưa: đường đua băng dính,|-|10|0|0.12
+1|hoặc rạp phim đèn pin.|-|10|3|0.36
+2|Bố mẹ mệt: túi bí mật,|-|10|0|0.12
+2|đọc sách. Nằm cũng chơi được.|-|10|3|0.36
+3|Con thừa năng lượng: ếch nhảy, gấu bò,|-|10|0|0.12
+3|tượng đá.|-|10|3|0.36
+4|Đi xe hay chờ món: săn xe đỏ,|-|10|0|0.12
+4|tìm hình tròn.|-|10|3|0.36
+5|Nhà đông trẻ con: bóng bay, hầm chăn.|-|10|0|0.36
+6|Dừng màn hình, chụp lại bảng này nhé!|-|10|0|0.12
+6|Video chi tiết có hết trên kênh.|-|8|6|0.9

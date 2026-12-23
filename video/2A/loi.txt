@@ -1,0 +1,12 @@
+0|Con nằm lăn ra siêu thị,|-|14|8|0.05
+0|cả dãy hàng quay lại!|-|10|10|0.38
+1|Việc đầu tiên không phải là dạy con,|-|10|0|0.1
+1|mà là mình hít một hơi.|-|4|-2|0.25
+1|Mình mà hét thì có hai người cùng ăn vạ.|Mình mà hét thì có 2 người cùng ăn vạ.|12|3|0.35
+2|Rồi ngồi xuống ngang tầm con, nói một câu ngắn:|-|12|0|0.15
+2|con giận vì không được mua, bố biết rồi.|“Con giận vì không được mua, bố biết rồi.”|2|-3|0.35
+3|Đưa con ra chỗ vắng, ngồi cạnh, chờ.|-|8|0|0.15
+3|Lúc đang khóc to, giảng giải gì con cũng khó nghe.|-|12|0|0.35
+4|Con dịu rồi mới ôm, mới nói chuyện.|-|8|2|0.15
+4|Và món đồ kia vẫn không mua.|-|8|-3|0.35
+5|Nhà bạn từng gặp cảnh này chưa?|-|8|6|0.9

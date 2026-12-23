@@ -1,0 +1,12 @@
+0|Con khóc ở cổng trường,|-|14|8|0.05
+0|đừng lẻn đi nhé!|-|14|8|0.36
+1|Quay lại không thấy mình,|-|10|0|0.12
+1|con có thể càng sợ, và bám hơn vào hôm sau.|-|10|3|0.36
+2|Thử ba bước: ôm một cái,|-|10|0|0.12
+2|nói một câu quen,|-|10|3|0.12
+2|rồi đi. Dưới một phút.|rồi đi. Dưới 1 phút.|10|0|0.36
+3|Câu hẹn phải là mốc con hiểu:|-|10|0|0.12
+3|ngủ dậy, ăn xế xong là bố đón.|“Ngủ dậy, ăn xế xong là bố đón.”|10|3|0.36
+4|Cho con mang một món quen, nếu trường đồng ý.|Cho con mang 1 món quen, nếu trường đồng ý.|10|0|0.36
+5|Và giữ lời: tuần đầu cố đón đúng hẹn.|-|10|0|0.36
+6|Bé nhà bạn khóc mấy hôm thì quen?|-|8|6|0.9

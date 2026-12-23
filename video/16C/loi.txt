@@ -1,0 +1,9 @@
+0|Đắp chăn cho con ba lần,|Đắp chăn cho con 3 lần,|14|8|0.05
+0|con đạp cả ba!|con đạp cả 3!|14|8|0.36
+1|Mình thấy lạnh, con thì thấy nóng. Tin ai bây giờ?|-|10|0|0.36
+2|Một cái nhiệt ẩm kế cho mình con số, thay vì cãi nhau.|1 cái nhiệt ẩm kế cho mình con số, thay vì cãi nhau.|10|0|0.36
+3|Nhưng nhớ sờ gáy và lưng con:|-|10|0|0.12
+3|ẩm mồ hôi là đang nóng, bớt một lớp.|ẩm mồ hôi là đang nóng, bớt 1 lớp.|10|3|0.36
+4|Khi nhận hàng, đặt cạnh một chiếc khác, xem lệch bao nhiêu.|Khi nhận hàng, đặt cạnh 1 chiếc khác, xem lệch bao nhiêu.|10|0|0.36
+5|Nắp pin phải chắc, và để ngoài tầm tay con.|-|10|0|0.36
+6|Nhà có đồng hồ báo nhiệt độ rồi thì khỏi mua thêm nhé.|-|8|6|0.9

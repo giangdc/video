@@ -1,0 +1,8 @@
+0|Mặc áo phao, ngồi ghế ô tô?|-|14|8|0.05
+0|Dây này đang lỏng đấy!|-|14|8|0.36
+1|Khi xe va chạm, lớp bông xẹp xuống, dây thừa ra một khoảng.|Khi xe va chạm, lớp bông xẹp xuống, dây thừa ra 1 khoảng.|10|0|0.36
+2|Nên cởi áo phao trước, rồi mới cài dây.|-|10|0|0.36
+3|Thử véo dây ở vai. Véo được một nếp là còn lỏng, siết thêm.|Thử véo dây ở vai. Véo được 1 nếp là còn lỏng, siết thêm.|10|0|0.36
+4|Cài xong, đắp áo lên trên dây. Vẫn ấm, mà vẫn chắc.|-|10|0|0.36
+5|Đây là khuyến cáo của viện nhi khoa Mỹ.|Đây là khuyến cáo của Viện Nhi khoa Mỹ (AAP).|10|0|0.36
+6|Gửi cho nhà nào sắp chở con về quê nhé!|-|8|6|0.9

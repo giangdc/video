@@ -1,0 +1,12 @@
+0|Con không ghét sách đâu,|-|12|6|0.05
+0|con không thấy sách thôi!|-|10|10|0.38
+1|Sách xếp như tủ người lớn thì con chỉ thấy gáy.|-|12|0|0.12
+1|Làm sao biết cuốn nào có con voi?|-|8|6|0.35
+2|Quay bìa ra ngoài, thấp ngang tay con,|-|10|0|0.08
+2|là con tự chọn được.|-|8|3|0.35
+3|Để năm đến bảy cuốn thôi, mỗi tuần đổi một lần.|Để 5 đến 7 cuốn thôi, mỗi tuần đổi 1 lần.|10|0|0.35
+4|Nếu mua kệ: cạnh bo tròn, không ọp ẹp,|-|8|0|0.08
+4|và phải cố định vào tường.|-|6|-3|0.35
+5|Chưa cần mua ngay đâu.|-|8|3|0.12
+5|Thử dựng sách dựa tường một tuần, xem con có cầm không.|Thử dựng sách dựa tường 1 tuần, xem con có cầm không.|10|0|0.35
+6|Con bạn đang mê cuốn nào?|-|8|6|0.9

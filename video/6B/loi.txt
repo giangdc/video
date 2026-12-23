@@ -1,0 +1,11 @@
+0|Đọc sách cho con kiểu này|-|14|8|0.05
+0|thì phí cuốn sách!|-|14|8|0.36
+1|Đọc hết chữ trong hai phút, rồi gấp sách lại.|Đọc hết chữ trong 2 phút, rồi gấp sách lại.|10|0|0.36
+2|Thử dừng ở mỗi trang và hỏi:|-|10|0|0.12
+2|con chó đâu rồi?|“Con chó đâu rồi?”|10|3|0.36
+3|Con nói: chó.|Con nói: “Chó.”|10|0|0.12
+3|Mình thêm một chút: ừ, chó chạy.|Mình thêm một chút: “Ừ, chó chạy!”|10|3|0.36
+4|Hỏi xong thì chờ năm giây. Khó lắm, vì mình cứ muốn trả lời hộ.|Hỏi xong thì chờ 5 giây. Khó lắm, vì mình cứ muốn trả lời hộ.|10|0|0.36
+5|Con đòi đọc lại lần thứ hai mươi cũng tốt,|-|10|0|0.12
+5|lặp lại là cách con học.|lặp lại là cách con học.|10|3|0.36
+6|Cuốn nào nhà bạn đã đọc tới thuộc lòng?|-|8|6|0.9

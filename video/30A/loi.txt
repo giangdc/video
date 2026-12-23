@@ -1,0 +1,9 @@
+0|Món con thích nhất|-|14|8|0.05
+0|lại không nằm trên kệ!|-|14|8|0.36
+1|Ba mươi ngày, bao nhiêu mẹo, đây là điều mình muốn giữ lại.|30 ngày, bao nhiêu mẹo, đây là điều mình muốn giữ lại.|10|0|0.36
+2|Thứ con thích nhất, là lúc bố mẹ ngồi xuống sàn chơi cùng con.|-|10|0|0.36
+3|Mười phút thôi. Không điện thoại.|10 phút thôi. Không điện thoại.|10|0|0.12
+3|Con dẫn trò, mình theo.|-|10|3|0.36
+4|Không cần đồ chơi mới, không cần trò gì giỏi giang.|-|10|0|0.36
+5|Cảm ơn bạn đã ở lại xem đến ngày thứ ba mươi.|Cảm ơn bạn đã ở lại xem đến ngày thứ 30.|10|0|0.36
+6|Khoảnh khắc nào với con tháng này, bạn muốn giữ lại?|-|8|6|0.9

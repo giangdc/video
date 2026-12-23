@@ -1,0 +1,9 @@
+# khong day video
+*.mp4
+*.mov
+*.webm
+*.mkv
+.~lock*
+__pycache__/
+*.pyc
+.env*

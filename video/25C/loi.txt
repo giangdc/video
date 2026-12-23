@@ -1,0 +1,10 @@
+0|Mua thảm cho con,|-|14|8|0.05
+0|đừng nhìn hoa văn trước!|-|14|8|0.36
+1|Một là mùi. Mở ra để chỗ thoáng,|-|10|0|0.12
+1|vài ngày vẫn nồng thì trả lại.|-|10|3|0.36
+2|Hai là độ trượt. Đi tất, đẩy thử chân trên thảm.|-|10|0|0.36
+3|Ba là mảnh rời. Viền nhỏ thì con sẽ gặm, sẽ bóc.|-|10|0|0.36
+4|Thảm chỉ đỡ đau khi ngã nhẹ,|-|10|0|0.12
+4|không chống được ngã từ trên cao.|-|10|3|0.36
+5|Mỗi tuần lật lên, lau khô mặt dưới, kẻo mốc.|-|10|0|0.36
+6|Đo phòng rồi hãy đặt nhé!|-|8|6|0.9

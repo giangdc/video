@@ -1,0 +1,12 @@
+0|Tìm ba thứ hình tròn quanh bạn.|Tìm 3 thứ hình tròn quanh bạn.|14|8|0.05
+0|Bắt đầu!|-|14|8|0.36
+1|Cái đĩa,|-|10|0|0.12
+1|đồng hồ,|-|10|3|0.12
+1|bánh xe đồ chơi.|-|10|0|0.36
+2|Hết hình tròn thì săn hình vuông: cái gối,|-|10|0|0.12
+2|ô cửa sổ,|-|10|3|0.12
+2|quyển sách.|-|10|0|0.36
+3|Khoét một lỗ tròn trên tờ bìa làm kính lúp, con nhập vai ngay.|Khoét 1 lỗ tròn trên tờ bìa làm kính lúp, con nhập vai ngay.|10|0|0.36
+4|Để con dẫn đường, mình chạy theo.|-|10|0|0.36
+5|Lúc chờ món ở quán ăn, chơi trò này lại càng hợp.|-|10|0|0.36
+6|Chỗ bạn đang ngồi có mấy hình tròn?|-|8|6|0.9

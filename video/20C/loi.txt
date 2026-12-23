@@ -1,0 +1,10 @@
+0|Rầm!|-|14|8|0.05
+0|Con chỉ tìm một cái ô tô thôi đấy!|Con chỉ tìm 1 cái ô tô thôi đấy!|14|8|0.36
+1|Một thùng to đựng tất cả, muốn lấy một món là phải đổ cả thùng.|1 thùng to đựng tất cả, muốn lấy 1 món là phải đổ cả thùng.|10|0|0.36
+2|Đổi sang vài thùng nhỏ, dán hình bên ngoài:|-|10|0|0.12
+2|xe, khối, gấu. Con chưa biết chữ, nhưng biết hình.|-|10|3|0.36
+3|Chọn thùng nhẹ, con tự kéo được, mép không sắc.|-|10|0|0.12
+3|Nắp nặng thì bỏ, dễ kẹp tay.|-|10|3|0.36
+4|Nếu mua cả kệ thì bắt vít vào tường. Con nào rồi cũng thử trèo.|-|10|0|0.36
+5|Hoặc lấy thùng các tông dán hình, dùng thử một tuần trước. Miễn phí!|Hoặc lấy thùng các tông dán hình, dùng thử 1 tuần trước. Miễn phí!|10|0|0.36
+6|Nhà bạn đang đựng đồ chơi bằng gì?|-|8|6|0.9

@@ -1,0 +1,10 @@
+0|Chín rưỡi tối,|9 rưỡi tối,|14|8|0.05
+0|con vẫn nhảy trên giường?|-|14|8|0.36
+1|Con không thích bị bất ngờ, nên tối nào cũng đi đúng bốn bước.|Con không thích bị bất ngờ, nên tối nào cũng đi đúng 4 bước.|10|0|0.36
+2|Một, tắm nước ấm.|1. Tắm nước ấm.|10|0|0.12
+2|Hai, đánh răng.|2. Đánh răng.|10|3|0.36
+3|Ba, đọc hai cuốn sách. Hai là hai, nói trước từ đầu.|3. Đọc 2 cuốn sách. 2 là 2, nói trước từ đầu.|10|0|0.36
+4|Bốn, ôm con, nói một câu giống nhau mỗi tối, rồi tắt đèn.|4. Ôm con, nói 1 câu giống nhau mỗi tối, rồi tắt đèn.|10|0|0.36
+5|Theo CDC, trẻ một đến hai tuổi cần mười một đến mười bốn tiếng ngủ mỗi ngày, tính cả ngủ trưa.|Theo CDC, trẻ 1-2 tuổi cần 11-14 tiếng ngủ mỗi ngày, tính cả ngủ trưa.|10|0|0.36
+6|Đừng mong tối đầu đã được.|-|10|0|0.12
+6|Cứ lặp lại một, hai tuần nhé.|Cứ lặp lại 1-2 tuần nhé.|8|6|0.9

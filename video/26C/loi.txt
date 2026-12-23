@@ -1,0 +1,12 @@
+0|Mở hộp ra,|-|14|8|0.05
+0|cất ngay món này đi!|-|14|8|0.36
+1|Là viên thuốc giả. Phần còn lại, chia làm hai bên: giữ và cất.|Là viên thuốc giả. Phần còn lại, chia làm 2 bên: giữ và cất.|10|0|0.36
+2|Bên giữ: ống nghe,|-|10|0|0.12
+2|nhiệt kế to,|-|10|3|0.12
+2|cái hộp xách.|-|10|0|0.36
+3|Bên cất: viên thuốc giả, lọ tí hon.|-|10|0|0.12
+3|Vừa dễ hóc, vừa làm con tưởng thuốc là đồ chơi.|-|10|3|0.36
+4|Ống nghe có dây thì chỉ chơi khi có người lớn,|-|10|0|0.12
+4|xong là cất, tránh quấn cổ.|-|10|3|0.36
+5|Thuốc thật thì luôn để tủ cao, có khóa.|-|10|0|0.36
+6|Con bạn thích khám cho ai nhất?|-|8|6|0.9

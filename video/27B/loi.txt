@@ -1,0 +1,10 @@
+0|Bao lì xì này,|-|14|8|0.05
+0|ông bà không nỡ bóc đâu!|-|14|8|0.36
+1|Vì là con tự làm. Phong bao đỏ trơn, bút sáp, hình dán cỡ to.|-|10|0|0.36
+2|Chấm ngón tay vào màu vàng,|-|10|0|0.12
+2|in năm chấm thành bông mai.|in 5 chấm thành bông mai.|10|3|0.36
+3|Bên cạnh để con ký tên, một nét nguệch ngoạc rất oai.|-|10|0|0.36
+4|Mặt sau ghi: con làm lúc hai tuổi rưỡi.|Mặt sau ghi: “Con làm lúc 2 tuổi rưỡi.”|10|0|0.12
+4|Dòng này mới là món quà.|-|10|3|0.36
+5|Xong tập đưa bằng hai tay, với gấu trước.|Xong tập đưa bằng 2 tay, với gấu trước.|10|0|0.36
+6|Nhà bạn thử không? Lưu lại làm trước Tết nhé!|-|8|6|0.9

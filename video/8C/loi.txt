@@ -1,0 +1,10 @@
+0|Bộ ghép hình càng nhiều mảnh,|-|14|8|0.05
+0|con càng mau bỏ!|-|14|8|0.36
+1|Tưởng nhiều mảnh thì chơi được lâu. Ngược lại mới đúng.|-|10|0|0.36
+2|Bé mới tập nên bắt đầu ba đến sáu mảnh to, hình quen như ô tô, con mèo.|Bé mới tập nên bắt đầu 3-6 mảnh to, hình quen như ô tô, con mèo.|10|0|0.36
+3|Ghép được là con vui, vui thì con chơi lại.|-|10|0|0.36
+4|Sờ cạnh xem có dăm không,|-|10|0|0.12
+4|kéo thử núm xem có bung không.|-|10|3|0.12
+4|Núm bung là thành mảnh nhỏ nguy hiểm.|-|10|0|0.36
+5|Ghép trơn tru rồi mới lên thêm mảnh.|-|10|0|0.36
+6|Bé nhà bạn ghép được mấy mảnh rồi?|-|8|6|0.9

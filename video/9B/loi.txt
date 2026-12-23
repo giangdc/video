@@ -1,0 +1,13 @@
+0|Xoẹt!|-|14|8|0.05
+0|Phòng khách thành đường đua rồi đây!|-|14|8|0.36
+1|Dán hai vạch băng dính giấy song song, là có một con đường.|Dán 2 vạch băng dính giấy song song, là có 1 con đường.|10|0|0.36
+2|Thêm ngã tư.|-|10|0|0.12
+2|Thêm ba ô làm bãi đỗ xe.|Thêm 3 ô làm bãi đỗ xe.|10|3|0.36
+3|Giơ tờ giấy đỏ là dừng,|-|10|0|0.12
+3|tờ xanh là đi.|-|10|3|0.12
+3|Con học chờ đợi mà không cần ai giảng.|-|10|0|0.36
+4|Xe đỏ vào ô số một, xe xanh vào ô số hai.|Xe đỏ vào ô số 1, xe xanh vào ô số 2.|10|0|0.12
+4|Vậy là thêm màu và số.|-|10|3|0.36
+5|Chơi xong bóc luôn cho khỏi để lại keo.|-|10|0|0.12
+5|Sàn gỗ thì thử một góc trước.|Sàn gỗ thì thử 1 góc trước.|10|3|0.36
+6|Nhà bạn sẽ xây thêm gì: cây xăng hay cây cầu?|-|8|6|0.9

@@ -1,0 +1,11 @@
+0|Một ngày, năm nhà, năm khay kẹo.|1 ngày, 5 nhà, 5 khay kẹo.|14|8|0.05
+0|Đỡ sao đây?|-|14|8|0.36
+1|Cái phải giữ chặt là an toàn:|-|10|0|0.12
+1|hạt dưa, hạt bí, kẹo cứng, thạch viên thì không, vì dễ hóc.|-|10|3|0.36
+2|Còn đồ ngọt thì không cần cấm tuyệt đối.|-|10|0|0.12
+2|Mỗi ngày con chọn một món, ăn sau bữa chính.|Mỗi ngày con chọn 1 món, ăn sau bữa chính.|10|3|0.36
+3|Nói với bà trước khi tới:|-|10|0|0.12
+3|bà ơi, con nhờ bà giữ khay hạt lên cao nhé!|“Bà ơi, con nhờ bà giữ khay hạt lên cao nhé!”|10|3|0.36
+4|Nhờ bà thì bà vui, hơn là cấm bà.|-|10|0|0.36
+5|Cho con ăn no trước khi đi chúc Tết, đỡ xin hẳn.|-|10|0|0.36
+6|Gửi video này vào nhóm gia đình trước Tết nhé!|-|8|6|0.9

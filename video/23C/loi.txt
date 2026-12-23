@@ -1,0 +1,10 @@
+0|Hai mươi cái bình giống nhau,|20 cái bình giống nhau,|14|8|0.05
+0|cái nào của con?|-|14|8|0.36
+1|Đi lớp là đồ dùng dễ lẫn, nên phải có nhãn tên.|-|10|0|0.36
+2|Bình, hộp cơm, dép thì dùng nhãn dán.|-|10|0|0.12
+2|Quần áo thì dùng loại ủi, hoặc loại dán mác.|-|10|3|0.36
+3|Chọn nhãn có hình.|-|10|0|0.12
+3|Con chưa đọc được tên, nhưng nhận ra con khủng long.|-|10|3|0.36
+4|Dán thử một cái, rửa mười lần. Còn dính thì hẵng dán hết.|Dán thử 1 cái, rửa 10 lần. Còn dính thì hẵng dán hết.|10|0|0.36
+5|Khoe lên mạng thì nhớ che tên thật, và tên trường của con.|-|10|0|0.36
+6|Cần gấp? Bút dạ không phai, thêm băng dính trong, cũng dùng tạm được.|-|8|6|0.9

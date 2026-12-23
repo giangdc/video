@@ -1,0 +1,10 @@
+0|Cho con gần ba tuổi cầm kéo?|Cho con gần 3 tuổi cầm kéo?|14|8|0.05
+0|Được, nhưng không phải cây này!|-|14|8|0.36
+1|Kéo đầu tiên nên có đầu tròn, lưỡi ngắn, chỉ cắt được giấy.|-|10|0|0.36
+2|Loại có lò xo tự bật ra, thì tay con đỡ mỏi.|-|10|0|0.36
+3|Bắt đầu bằng dải giấy hẹp, một nhát là đứt.|Bắt đầu bằng dải giấy hẹp, 1 nhát là đứt.|10|0|0.12
+3|Con sướng lắm!|-|10|3|0.36
+4|Luật chơi: ngồi mới cắt, chỉ cắt giấy.|-|10|0|0.12
+4|Tóc và rèm thì không!|-|10|3|0.36
+5|Chơi xong, người lớn cất lên cao.|-|10|0|0.36
+6|Con bạn từng tự cắt tóc chưa?|-|8|6|0.9

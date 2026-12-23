@@ -1,0 +1,8 @@
+0|Đồ chơi đầy nhà,|-|14|8|0.05
+0|mà con vẫn kêu chán?|-|14|8|0.36
+1|Thử làm ngược lại: cất đi hai phần ba.|Thử làm ngược lại: cất đi 2/3.|10|0|0.36
+2|Chia làm ba thùng. Chỉ để một thùng ở ngoài.|Chia làm 3 thùng. Chỉ để 1 thùng ở ngoài.|10|0|0.36
+3|Trên kệ còn khoảng sáu món, con nhìn là thấy.|Trên kệ còn khoảng 6 món, con nhìn là thấy.|10|0|0.36
+4|Hai tuần đổi một lần. Đồ cũ quay lại, con mừng như đồ mới.|2 tuần đổi 1 lần. Đồ cũ quay lại, con mừng như đồ mới.|10|0|0.36
+5|Trừ món ruột: gấu đi ngủ thì không bao giờ cất.|-|10|0|0.36
+6|Thử hai tuần, rồi kể mình nghe nhé!|Thử 2 tuần, rồi kể mình nghe nhé!|8|6|0.9

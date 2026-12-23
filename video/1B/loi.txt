@@ -1,0 +1,14 @@
+0|Đừng mua đồ chơi nữa,|-|14|8|0.05
+0|đổ rổ tất ra đây!|-|10|10|0.38
+1|Trò một: tìm đôi cho tất.|Trò 1: tìm đôi cho tất.|8|3|0.15
+1|Nhờ con ghép hai chiếc giống nhau.|Nhờ con ghép 2 chiếc giống nhau.|10|0|0.12
+1|Con chơi, mình gấp xong đồ.|-|10|2|0.35
+2|Trò hai: đi trên dây.|Trò 2: đi trên dây.|8|3|0.15
+2|Dán băng dính giấy thành đường thẳng, rồi đường cong.|-|12|0|0.12
+2|Con giữ thăng bằng đi hết đường.|-|10|2|0.35
+3|Trò ba: ném bóng vào hộp.|Trò 3: ném bóng vào hộp.|8|3|0.15
+3|Bóng phải to hơn miệng con,|-|8|0|0.08
+3|đừng dùng bi hay bóng nhỏ.|-|8|-2|0.35
+4|Mỗi trò chỉ cần năm đến mười phút.|Mỗi trò chỉ cần 5 đến 10 phút.|10|0|0.12
+4|Con chán thì đổi, không cần ép chơi cho xong.|-|10|0|0.35
+5|Lưu lại cho hôm nào mưa không ra ngoài được nhé.|-|8|4|0.9

@@ -1,0 +1,10 @@
+0|Con ném đồ,|-|10|10|0.08
+0|có khi vì thiếu đúng một từ!|có khi vì thiếu đúng 1 từ!|10|6|0.38
+1|Từ đó là: giận.|Từ đó là: “giận”.|4|2|0.2
+1|Vẽ bốn khuôn mặt ra giấy: vui, buồn, giận, sợ.|Vẽ 4 khuôn mặt ra giấy: vui, buồn, giận, sợ.|6|0|0.35
+2|Hai bố con đứng trước gương, bắt chước từng mặt.|2 bố con đứng trước gương, bắt chước từng mặt.|10|3|0.35
+3|Cả ngày, gặp chuyện gì thì hỏi:|-|10|0|0.12
+3|con đang giống mặt nào?|“Con đang giống mặt nào?”|4|6|0.35
+4|Có từ để gọi, con sẽ dần bớt dùng tay chân để nói.|-|10|0|0.35
+5|Dán tờ giấy lên tủ lạnh, ngang tầm mắt con.|-|10|0|0.15
+5|Thử một tuần rồi kể mình nghe nhé.|Thử 1 tuần rồi kể mình nghe nhé.|8|5|0.9

@@ -1,0 +1,10 @@
+0|Cho con hai tuổi vào bếp?|Cho con 2 tuổi vào bếp?|14|8|0.05
+0|Được, nếu làm thế này!|-|14|8|0.36
+1|Con có góc riêng ở bàn thấp, không lại gần bếp nóng.|-|10|0|0.36
+2|Xé rau xà lách. Xé to xé nhỏ gì cũng ra salad.|-|10|0|0.36
+3|Bóc trứng luộc đã nguội. Bóc xong thường con ăn luôn.|-|10|0|0.36
+4|Cho chuối vào túi kín rồi bóp nát, trộn sữa chua.|-|10|0|0.36
+5|Dao, bếp nóng, nồi nước sôi:|-|10|0|0.12
+5|có vạch đỏ, con không được bước qua.|-|10|3|0.36
+6|Món tự tay làm, con dễ chịu nếm thử hơn.|-|10|0|0.12
+6|Hôm nay con bạn phụ món gì?|-|8|6|0.9

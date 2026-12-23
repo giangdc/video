@@ -1,0 +1,12 @@
+0|Hai tuổi rưỡi|2 tuổi rưỡi|14|8|0.05
+0|là làm được việc nhà rồi đấy!|-|14|8|0.36
+1|Nhiều khi con thích việc nhà hơn đồ chơi, vì đó là việc thật.|-|10|0|0.36
+2|Bỏ quần áo vào giỏ.|-|10|0|0.12
+2|Vứt rác của mình vào thùng.|-|10|3|0.36
+3|Xếp thìa nhựa ra bàn.|-|10|0|0.12
+3|Lau vệt nước bằng khăn nhỏ.|-|10|3|0.36
+4|Tưới cây bằng cốc bé.|-|10|0|0.12
+4|Nhặt lá rau cùng bố mẹ.|-|10|3|0.36
+5|Sẽ lâu gấp ba lần tự làm, nên chọn lúc không vội.|Sẽ lâu gấp 3 lần tự làm, nên chọn lúc không vội.|10|0|0.36
+6|Khen đúng việc: cảm ơn con đã lau bàn!|Khen đúng việc: “Cảm ơn con đã lau bàn!”|10|0|0.12
+6|Con bạn làm được mấy việc rồi?|-|8|6|0.9

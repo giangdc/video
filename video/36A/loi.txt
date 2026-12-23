@@ -1,0 +1,8 @@
+0|Sáu giờ chiều. Nồi đang trào,|6 giờ chiều. Nồi đang trào,|14|8|0.05
+0|con đang khóc, điện thoại đang reo!|-|14|8|0.36
+1|Giờ này con đói, con mệt, mà mình cũng cạn pin.|-|10|0|0.36
+2|Mẹo một: đưa con một đĩa rau quả trước bữa.|Mẹo 1: đưa con 1 đĩa rau quả trước bữa.|10|0|0.36
+3|Mẹo hai: ngồi xuống với con năm phút, rồi hẵng vào bếp.|Mẹo 2: ngồi xuống với con 5 phút, rồi hẵng vào bếp.|10|0|0.36
+4|Mẹo ba: cho con một việc cạnh mình: nhặt rau, xếp thìa.|Mẹo 3: cho con 1 việc cạnh mình: nhặt rau, xếp thìa.|10|0|0.36
+5|Mẹo bốn: ngày nào mệt thì cơm, trứng, rau. Vậy là đủ một bữa rồi!|Mẹo 4: ngày nào mệt thì cơm, trứng, rau. Vậy là đủ 1 bữa rồi!|10|0|0.36
+6|Nhà bạn hay nổ tung lúc mấy giờ?|-|8|6|0.9

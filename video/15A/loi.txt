@@ -1,0 +1,11 @@
+0|Ăn, ngủ, ăn vạ:|-|14|8|0.05
+0|nhà bạn khổ vì cái nào?|-|14|8|0.36
+1|Ăn thì để trống trước bữa, bát nhỏ, xúc ít.|-|10|0|0.36
+2|Ngủ thì bốn bước giống nhau, tối nào cũng vậy.|Ngủ thì 4 bước giống nhau, tối nào cũng vậy.|10|0|0.36
+3|Ăn vạ thì mình hít thở trước, rồi mới ngồi xuống với con.|-|10|0|0.36
+4|Có bé nói nhẹ là nghe, có bé phải ôm mới dịu.|-|10|0|0.12
+4|Không có một công thức chung.|Không có 1 công thức chung.|10|3|0.36
+5|Nửa tháng tới có: đi chơi xa,|-|10|0|0.12
+5|trường lớp,|-|10|3|0.12
+5|và chuẩn bị Tết.|-|10|0|0.36
+6|Bạn đang đau đầu nhất chuyện gì? Bình luận nhé!|-|8|6|0.9

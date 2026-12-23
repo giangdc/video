@@ -1,0 +1,11 @@
+0|Con cáu, mình cũng cáu.|-|14|8|0.05
+0|Mở cửa ra ngoài thôi!|-|14|8|0.36
+1|Ở nhà cả ngày, đến chiều là cả hai cùng khó chịu.|Ở nhà cả ngày, đến chiều là cả 2 cùng khó chịu.|10|0|0.36
+2|Ra sân hai mươi phút, chẳng cần đi đâu xa.|Ra sân 20 phút, chẳng cần đi đâu xa.|10|0|0.36
+3|Nhảy qua ba vạch gạch.|Nhảy qua 3 vạch gạch.|10|0|0.12
+3|Nhặt ba chiếc lá khác nhau.|Nhặt 3 chiếc lá khác nhau.|10|3|0.12
+3|Đuổi theo cái bóng của mình.|-|10|0|0.36
+4|Mang lá về xếp từ nhỏ đến to, là có thêm một trò trong nhà.|Mang lá về xếp từ nhỏ đến to, là có thêm 1 trò trong nhà.|10|0|0.36
+5|Nắm tay con gần đường xe,|-|10|0|0.12
+5|tránh ao nước và chó lạ.|-|10|3|0.36
+6|Chiều nay trời đẹp thì đi luôn nhé!|-|8|6|0.9

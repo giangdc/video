@@ -1,0 +1,10 @@
+0|Nghịch màu nước|-|14|8|0.05
+0|mà tay vẫn sạch bong!|-|14|8|0.36
+1|Bóp hai màu vào túi zip dày, đuổi hết khí, khóa lại.|Bóp 2 màu vào túi zip dày, đuổi hết khí, khóa lại.|10|0|0.36
+2|Dán kín mép bằng băng dính, rồi dán chặt túi xuống mặt bàn.|-|10|0|0.36
+3|Con miết ngón tay lên túi.|-|10|0|0.12
+3|Vàng gặp xanh dương thì ra xanh lá!|-|10|3|0.36
+4|Vẽ vòng tròn,|-|10|0|0.12
+4|xoa một cái là xóa, vẽ lại từ đầu.|-|10|3|0.36
+5|Túi ni lông thì không để con chơi một mình. Chơi xong cất ngay.|-|10|0|0.36
+6|Hai màu nào trộn ra đẹp nhất? Thử rồi mách mình nhé!|2 màu nào trộn ra đẹp nhất? Thử rồi mách mình nhé!|8|6|0.9

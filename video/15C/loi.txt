@@ -1,0 +1,10 @@
+0|Chân con không chạm đất|-|14|8|0.05
+0|là mua sai xe rồi!|-|14|8|0.36
+1|Trước khi mua, đo chân con, từ sàn lên đáy quần.|-|10|0|0.36
+2|Yên thấp nhất của xe phải thấp hơn số đó một chút,|-|10|0|0.12
+2|để cả bàn chân con đặt được xuống đất.|-|10|3|0.36
+3|Nhấc thử xe. Nặng quá thì con không điều khiển được.|-|10|0|0.36
+4|Mũ phải mua cùng lúc với xe.|-|10|0|0.12
+4|Đội ngang trán, dây vừa khít, lắc đầu không xê dịch.|-|10|3|0.36
+5|Chỉ chạy ở sân phẳng, không dốc, không có xe cộ.|-|10|0|0.36
+6|Bé nhà bạn đã thử xe thăng bằng chưa?|-|8|6|0.9

@@ -1,0 +1,10 @@
+0|Sắp giờ ngủ trưa|-|14|8|0.05
+0|mà con vẫn chạy ầm ầm?|-|14|8|0.36
+1|Cho con làm ếch, nhảy năm cái.|Cho con làm ếch, nhảy 5 cái.|10|0|0.36
+2|Đi như gấu từ ghế ra cửa, bốn chi chạm đất.|Đi như gấu từ ghế ra cửa, 4 chi chạm đất.|10|0|0.36
+3|Đứng như cò, một chân, đếm tới ba.|Đứng như cò, 1 chân, đếm tới 3.|10|0|0.36
+4|Rồi bò như rùa, thật chậm, thật chậm.|-|10|0|0.12
+4|Bước này để con hạ nhịp.|-|10|3|0.36
+5|Cuối cùng, làm con mèo cuộn tròn ngủ.|-|10|0|0.12
+5|Đèn tắt dần.|-|10|3|0.36
+6|Nhà bạn thêm con gì nữa?|-|8|6|0.9

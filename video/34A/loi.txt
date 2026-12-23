@@ -1,0 +1,9 @@
+0|Miệng đầy sô cô la,|-|14|8|0.05
+0|mà con bảo: con không ăn đâu!|mà con bảo: “Con không ăn đâu!”|14|8|0.36
+1|Ở tuổi này, con hay lẫn giữa điều có thật, và điều con mong là thật.|-|10|0|0.36
+2|Đã biết rồi thì đừng hỏi bẫy: ai ăn đây?|Đã biết rồi thì đừng hỏi bẫy: “Ai ăn đây?”|10|0|0.36
+3|Nói thẳng điều mình thấy: bố thấy sô cô la trên miệng con.|Nói thẳng điều mình thấy: “Bố thấy sô cô la trên miệng con.”|10|0|0.12
+3|Mình đi lau nhé!|-|10|3|0.36
+4|Con nhận thì cảm ơn con đã nói thật, rồi cùng nhau dọn.|-|10|0|0.36
+5|Càng sợ bị mắng, con càng muốn giấu.|-|10|0|0.36
+6|Câu chối tội hài nhất của con bạn là gì?|-|8|6|0.9

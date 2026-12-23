@@ -1,0 +1,11 @@
+0|Đừng vứt|-|14|8|0.05
+0|bức vẽ nguệch ngoạc này đi!|-|14|8|0.36
+1|Nhìn như cuộn len rối, nhưng tay con vừa làm một việc rất khó.|-|10|0|0.36
+2|Đầu tiên là chấm.|-|10|0|0.12
+2|Rồi nét kéo dài.|-|10|3|0.12
+2|Rồi một hôm, tự nhiên có một vòng tròn.|-|10|0|0.36
+3|Bớt hỏi: con vẽ con gì đây?|Bớt hỏi: “Con vẽ con gì đây?”|10|0|0.12
+3|Đổi thành: kể cho bố nghe bức này đi.|Đổi thành: “Kể cho bố nghe bức này đi!”|10|3|0.36
+4|Dán giấy to lên tường cho con vẽ đứng, vai và tay được vận động nhiều hơn.|-|10|0|0.36
+5|Ghi ngày sau mỗi bức, vài tháng nữa nhìn lại thích lắm.|-|10|0|0.36
+6|Con bạn đang ở nét nào rồi?|-|8|6|0.9

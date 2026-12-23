@@ -1,0 +1,10 @@
+0|Góc bàn nhà bạn|-|14|8|0.05
+0|có ngang trán con không?|-|14|8|0.36
+1|Đo thử đi, rồi bạn sẽ muốn bọc ngay.|-|10|0|0.36
+2|Chọn miếng to, dày, dán chắc.|-|10|0|0.12
+2|Miếng nhỏ xíu, con bóc ra là thành đồ dễ hóc.|-|10|3|0.36
+3|Dán xong một ngày, giật thử xem có bong không.|Dán xong 1 ngày, giật thử xem có bong không.|10|0|0.36
+4|Thanh chắn giường phải ép sát nệm, không có khe để con kẹt vào.|-|10|0|0.12
+4|Dùng đúng tuổi và loại giường nhà sản xuất ghi.|-|10|3|0.36
+5|Chưa muốn mua thì hạ nệm xuống thấp, đặt thảm mềm bên cạnh.|-|10|0|0.36
+6|Bạn đo góc bàn nhà mình chưa?|-|8|6|0.9

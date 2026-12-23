@@ -1,0 +1,214 @@
+@31A|Con hỏi tại sao cả ngày
+0|Tại sao trời tối?
+0|Tại sao bố ngủ?
+0|Tại sao, lại tại sao?
+1|Nhiều khi con không cần đáp án. Con muốn nói chuyện tiếp với mình.
+2|Thử hỏi ngược lại: con nghĩ là tại sao?
+2|Rồi chờ con nói.
+3|Con bảo: tại mặt trời đi ngủ.
+3|Nghe hay hơn đáp án của mình!
+4|Muốn giải thích thì một câu ngắn thôi. Con muốn biết thêm sẽ hỏi tiếp.=>Muốn giải thích thì 1 câu ngắn thôi. Con muốn biết thêm sẽ hỏi tiếp.
+5|Không biết thì nói: bố chưa biết, mai mình cùng tìm.
+6|Câu tại sao nào của con làm bạn đứng hình?
+@31B|Trò cái gì biến mất
+0|Nhìn kỹ ba món này nhé.=>Nhìn kỹ 3 món này nhé.
+0|Xoẹt! Món nào vừa biến mất?
+1|Là cái ô tô! Trò này rèn trí nhớ cho con, không tốn đồng nào.
+2|Đặt ba món quen lên khay, cùng con gọi tên từng món.=>Đặt 3 món quen lên khay, cùng con gọi tên từng món.
+3|Phủ khăn, lén lấy đi một món.=>Phủ khăn, lén lấy đi 1 món.
+3|Rồi mở ra: ai trốn mất rồi?
+4|Con bí thì gợi ý: nó màu đỏ, có bánh xe.
+5|Dễ quá thì thêm món thứ tư.=>Dễ quá thì thêm món thứ 4.
+5|Rồi đổi vai, cho con giấu.
+6|Con bạn nhớ được mấy món? Tối nay thử nhé!
+@31C|Đồ cũ cho bé
+0|Được cho đồ cũ, mừng quá!
+0|Nhưng ba món này thì khoan nhận!=>Nhưng 3 món này thì khoan nhận!
+1|Một, ghế ô tô không rõ đã từng va chạm hay chưa.
+2|Hai, mũ bảo hiểm cũ. Xốp bên trong có thể hỏng, mà nhìn ngoài không thấy.
+3|Ba, đồ chơi bong sơn, gãy cạnh,
+3|hoặc nắp pin mất ốc.
+4|Còn quần áo, sách bìa cứng, khối xếp to thì cứ xin.
+5|Giặt sạch, lau khô là dùng tốt. Con lớn nhanh lắm!
+6|Món xin được đáng giá nhất của nhà bạn là gì?
+@32A|Con bỗng nói lắp
+0|Con con con con muốn...
+0|Nghe con lắp, đừng vội nhắc nói lại!
+1|Tầm hai đến năm tuổi, nhiều bé có lúc nói lắp. Phần lớn rồi tự hết.=>Tầm 2-5 tuổi, nhiều bé có lúc nói lắp. Phần lớn rồi tự hết.
+2|Câu: nói từ từ thôi, dễ làm con thấy mình nói sai.=>Câu “Nói từ từ thôi!” dễ làm con thấy mình nói sai.
+3|Thay vào đó, nhìn con, chờ con nói hết câu.
+3|Và tự mình nói chậm lại.
+4|Kéo dài quá sáu tháng, nặng dần, hoặc con gồng mặt, sợ nói,=>Kéo dài quá 6 tháng, nặng dần, hoặc con gồng mặt, sợ nói,
+4|thì đưa con đi khám.
+5|Mỗi ngày vài phút, tắt hết tiếng ồn, chỉ nghe con nói.
+6|Gửi cho người hay sửa lời con nhất nhà nhé!
+@32B|Kể chuyện bằng ba bức tranh
+0|Vẽ xấu cũng được!
+0|Ba tờ giấy này sắp thành một câu chuyện.=>3 tờ giấy này sắp thành 1 câu chuyện.
+1|Tờ một, con mèo. Tờ hai, quả bóng. Tờ ba, trời mưa.=>Tờ 1, con mèo. Tờ 2, quả bóng. Tờ 3, trời mưa.
+2|Mình mở đầu: ngày xưa có con mèo.
+2|Rồi chỉ sang tờ hai, để con kể tiếp.=>Rồi chỉ sang tờ 2, để con kể tiếp.
+3|Đổi chỗ ba tờ là ra chuyện khác.=>Đổi chỗ 3 tờ là ra chuyện khác.
+4|Con kể mèo bay lên trời, thì cứ để mèo bay. Đừng sửa!
+5|Con kẹt thì chỉ cần ba chữ: rồi sao nữa?=>Con kẹt thì chỉ cần 3 chữ: “Rồi sao nữa?”
+6|Mèo, bóng, trời mưa. Chuyện nhà bạn kết thúc thế nào?
+@32C|Thẻ học mua hay tự làm
+0|Hai trăm thẻ học,=>200 thẻ học,
+0|con chơi đúng một lần. Vì sao?=>con chơi đúng 1 lần. Vì sao?
+1|Vì giơ thẻ hỏi liên tục thì giống kiểm tra, không giống chơi.
+2|Lấy ra mười thẻ thôi, toàn thứ con gặp hằng ngày.=>Lấy ra 10 thẻ thôi, toàn thứ con gặp hằng ngày.
+3|Rồi cho con đi tìm đồ thật: thẻ chuối, đặt cạnh quả chuối.
+4|Nếu mua, chọn thẻ dày, góc tròn, mỗi thẻ một hình.=>Nếu mua, chọn thẻ dày, góc tròn, mỗi thẻ 1 hình.
+5|Còn tự làm thì in ảnh ông bà, in con mèo nhà mình.
+5|Bộ đó dễ mê hơn nhiều!
+6|Bạn đội mua, hay đội tự làm?
+@33A|Khen con thế nào
+0|Giỏi quá! Giỏi quá!
+0|Khen mãi một câu, con nghe có còn thích?=>Khen mãi 1 câu, con nghe có còn thích?
+1|Giỏi quá thì vui, nhưng con không biết mình vừa làm đúng chuyện gì.=>“Giỏi quá” thì vui, nhưng con không biết mình vừa làm đúng chuyện gì.
+2|Thử tả đúng việc con làm:
+2|con xếp đổ ba lần, mà vẫn xếp lại!=>“Con xếp đổ 3 lần, mà vẫn xếp lại!”
+3|Hoặc nói kết quả: con cho mượn bóng, bạn cười rồi kìa.=>Hoặc nói kết quả: “Con cho mượn bóng, bạn cười rồi kìa.”
+4|Bớt khen con thông minh,
+4|thêm khen con cố gắng.
+5|Mệt quá thì khỏi nói gì. Nhìn con và cười, cũng là khen rồi.
+6|Hôm nay bạn định khen con vì chuyện gì?
+@33B|Trò nổi hay chìm
+0|Thả quả cam vào nước:
+0|nổi hay chìm? Đoán nhanh nào!
+1|Nổi!
+1|Giờ bóc vỏ ra, thả lại xem.
+2|Thường là nó chìm! Vì lớp vỏ có nhiều bọt khí, giống cái áo phao.
+3|Kiếm thêm cái thìa, chiếc lá, củ khoai.
+3|Đoán trước, rồi mới thả.
+4|Thả xong, xếp thành hai nhóm: nổi, và chìm.=>Thả xong, xếp thành 2 nhóm: nổi và chìm.
+5|Ngồi sát cạnh con suốt lúc chơi, xong là đổ nước ngay.
+6|Món nào làm con bạn bất ngờ nhất?
+@33C|Áo phao dày và ghế ô tô
+0|Mặc áo phao, ngồi ghế ô tô?
+0|Dây này đang lỏng đấy!
+1|Khi xe va chạm, lớp bông xẹp xuống, dây thừa ra một khoảng.=>Khi xe va chạm, lớp bông xẹp xuống, dây thừa ra 1 khoảng.
+2|Nên cởi áo phao trước, rồi mới cài dây.
+3|Thử véo dây ở vai. Véo được một nếp là còn lỏng, siết thêm.=>Thử véo dây ở vai. Véo được 1 nếp là còn lỏng, siết thêm.
+4|Cài xong, đắp áo lên trên dây. Vẫn ấm, mà vẫn chắc.
+5|Đây là khuyến cáo của viện nhi khoa Mỹ.=>Đây là khuyến cáo của Viện Nhi khoa Mỹ (AAP).
+6|Gửi cho nhà nào sắp chở con về quê nhé!
+@34A|Bé tí đã nói dối
+0|Miệng đầy sô cô la,
+0|mà con bảo: con không ăn đâu!=>mà con bảo: “Con không ăn đâu!”
+1|Ở tuổi này, con hay lẫn giữa điều có thật, và điều con mong là thật.
+2|Đã biết rồi thì đừng hỏi bẫy: ai ăn đây?=>Đã biết rồi thì đừng hỏi bẫy: “Ai ăn đây?”
+3|Nói thẳng điều mình thấy: bố thấy sô cô la trên miệng con.=>Nói thẳng điều mình thấy: “Bố thấy sô cô la trên miệng con.”
+3|Mình đi lau nhé!
+4|Con nhận thì cảm ơn con đã nói thật, rồi cùng nhau dọn.
+5|Càng sợ bị mắng, con càng muốn giấu.
+6|Câu chối tội hài nhất của con bạn là gì?
+@34B|Trò tiếng gì đấy
+0|Nhắm mắt lại. Nghe này!
+0|Đố bạn đó là tiếng gì?
+1|Là cái thìa gõ vào cốc! Trò này chỉ cần đôi tai.
+2|Cho con quay lưng lại. Mình làm ra một tiếng động, con đoán.=>Cho con quay lưng lại. Mình làm ra 1 tiếng động, con đoán.
+3|Lắc chìa khóa.
+3|Vò tờ giấy.
+3|Rót nước vào cốc.
+4|Hết đồ thì cùng nghe ngoài cửa: tiếng xe, tiếng chim, tiếng rao.
+5|Muốn đoán thì phải im. Tự nhiên cả nhà yên được vài phút!
+6|Con bạn đoán tiếng gì nhanh nhất? Mình cá là tiếng bóc bánh!
+@34C|Đồ chơi kêu to
+0|Đưa đồ chơi này sát tai bạn,
+0|rồi bấm thử. Chói không?
+1|Con hay áp đồ chơi vào sát mặt. Bạn thấy chói thì con cũng chói.
+2|Trước khi mua, tìm nút chỉnh âm lượng,
+2|và công tắc tắt hẳn.
+3|Lỡ mua rồi mà kêu to, dán băng dính dày lên lỗ loa cho dịu bớt.
+4|Nắp pin phải có ốc vít. Con mở được bằng tay thì không dùng.
+5|Mỗi lần để ra một món có nhạc thôi, còn lại là đồ không pin.=>Mỗi lần để ra 1 món có nhạc thôi, còn lại là đồ không pin.
+6|Món nào kêu to đến mức bạn muốn giấu luôn?
+@35A|Đi được rồi mà cứ đòi bế
+0|Mới đi được năm bước,=>Mới đi được 5 bước,
+0|con giơ tay: bế! Bế bố!=>con giơ tay: “Bế! Bế bố!”
+1|Đường của mình mười phút, với chân con là dài gấp mấy lần.=>Đường của mình 10 phút, với chân con là dài gấp mấy lần.
+2|Hỏi con trước: con mỏi chân, hay con muốn ôm?
+3|Muốn ôm thì ngồi xuống ôm thật chặt, rồi đi tiếp.
+4|Mỏi thì chia nhỏ đường: đi tới gốc cây kia, bố bế một đoạn.=>Mỏi thì chia nhỏ đường: đi tới gốc cây kia, bố bế 1 đoạn.
+5|Hoặc đổi kiểu đi: nhảy qua vạch gạch, đi rón rén như mèo.
+6|Còn con mệt thật thì cứ bế. Vài năm nữa, muốn bế cũng không được!
+@35B|Đua thìa khoai tây
+0|Đi từ bếp ra cửa,
+0|không làm rơi. Bạn dám thử không?
+1|Lấy cái muôi to, đặt củ khoai tây lên.
+2|Con cầm hai tay cũng được. Đi thật chậm, mắt nhìn củ khoai.=>Con cầm 2 tay cũng được. Đi thật chậm, mắt nhìn củ khoai.
+3|Tới đích, thả khoai vào rổ!
+4|Rơi thì nhặt lên đi tiếp, không phải quay lại từ đầu.
+5|Còn bố mẹ thì đi giật lùi, cho công bằng!
+6|Nhà bạn ai làm rơi nhiều nhất?
+@35C|Xe đẩy gấp gọn thử gì
+0|Một tay bế con, một tay gấp xe.=>1 tay bế con, 1 tay gấp xe.
+0|Bạn gấp được không?
+1|Đó là bài thử đầu tiên. Bài hai: đai cài được cả vai lẫn hông.=>Đó là bài thử đầu tiên. Bài 2: đai cài được cả vai lẫn hông.
+2|Bài ba: đạp phanh, đẩy mạnh thử. Bánh phải đứng im.=>Bài 3: đạp phanh, đẩy mạnh thử. Bánh phải đứng im.
+3|Bài bốn: đừng treo túi nặng lên tay cầm, xe dễ bật ngửa.=>Bài 4: đừng treo túi nặng lên tay cầm, xe dễ bật ngửa.
+4|Bài năm: đo cốp xe và cửa thang máy trước khi đặt.=>Bài 5: đo cốp xe và cửa thang máy trước khi đặt.
+5|Lúc mở hay gấp xe, để con đứng xa, kẻo kẹp ngón tay.
+6|Và quan trọng nhất: con bạn còn chịu ngồi xe không?
+@36A|Sáu giờ chiều cả nhà nổ tung
+0|Sáu giờ chiều. Nồi đang trào,=>6 giờ chiều. Nồi đang trào,
+0|con đang khóc, điện thoại đang reo!
+1|Giờ này con đói, con mệt, mà mình cũng cạn pin.
+2|Mẹo một: đưa con một đĩa rau quả trước bữa.=>Mẹo 1: đưa con 1 đĩa rau quả trước bữa.
+3|Mẹo hai: ngồi xuống với con năm phút, rồi hẵng vào bếp.=>Mẹo 2: ngồi xuống với con 5 phút, rồi hẵng vào bếp.
+4|Mẹo ba: cho con một việc cạnh mình: nhặt rau, xếp thìa.=>Mẹo 3: cho con 1 việc cạnh mình: nhặt rau, xếp thìa.
+5|Mẹo bốn: ngày nào mệt thì cơm, trứng, rau. Vậy là đủ một bữa rồi!=>Mẹo 4: ngày nào mệt thì cơm, trứng, rau. Vậy là đủ 1 bữa rồi!
+6|Nhà bạn hay nổ tung lúc mấy giờ?
+@36B|Bố là ngọn núi
+0|Mệt quá thì nằm xuống đi.
+0|Trò này bố mẹ chỉ việc nằm!
+1|Bố là ngọn núi. Ô tô của con leo từ chân lên đỉnh.
+2|Núi chống tay lên một chút, là có đường hầm.=>Núi chống tay lên 1 chút, là có đường hầm.
+3|Thỉnh thoảng núi lửa rung lên. Xe chạy mau!
+4|Phủ cái khăn là núi tuyết. Con cào tuyết,
+4|mình được gãi lưng!
+5|Mười phút như thế: con được chơi, mình được nằm.=>10 phút như thế: con được chơi, mình được nằm.
+6|Gửi cho người đang mệt nhất nhà ngay!
+@36C|Ghế ăn cho bé
+0|Con ngồi ăn cứ ngọ nguậy?
+0|Nhìn xuống chân con xem!
+1|Chân treo lơ lửng thì khó ngồi yên.
+1|Có chỗ đặt chân, con vững hơn hẳn.
+2|Ghế chưa có thì kê tạm cái hộp chắc chắn, không trượt.
+3|Mua mới thì xem đai: cài được ở hông, và giữa hai chân.=>Mua mới thì xem đai: cài được ở hông, và giữa 2 chân.
+4|Lắc mạnh thử. Chân ghế càng rộng, càng khó đổ.
+5|Rồi nhìn các khe. Khe nào nhét được cơm, tối nào bạn cũng phải cạy!
+6|Cài đai rồi vẫn phải ngồi cạnh nhé. Con bạn ngồi yên mấy phút?
+@37A|Sắp ba tuổi năm mốc nên biết
+0|Con sắp ba tuổi.=>Con sắp 3 tuổi.
+0|Năm điều này, con bạn làm được mấy?=>5 điều này, con bạn làm được mấy?
+1|Một, nói chuyện qua lại được ít nhất hai lượt.=>1, nói chuyện qua lại được ít nhất 2 lượt.
+2|Hai, biết hỏi: ai, cái gì, ở đâu, tại sao.=>2, biết hỏi: ai, cái gì, ở đâu, tại sao.
+3|Ba, tự mặc được vài món rộng.=>3, tự mặc được vài món rộng.
+3|Bốn, dùng được nĩa.=>4, dùng được nĩa.
+4|Năm, để ý thấy bạn khác, và lại chơi cùng.=>5, để ý thấy bạn khác, và lại chơi cùng.
+5|Đây là mốc của CDC cho trẻ ba tuổi. Chưa tròn ba thì còn thời gian.=>Đây là mốc của CDC cho trẻ 3 tuổi. Chưa tròn 3 thì còn thời gian.
+5|Thấy lo thì hỏi bác sĩ nhi sớm.
+6|Con bạn được mấy trên năm?=>Con bạn được mấy trên 5?
+@37B|Xâu vòng mì ống
+0|Đừng nấu gói mì ống này vội.
+0|Nó sắp thành vòng cổ đấy!
+1|Chọn loại mì to nhất, thêm một sợi dây giày.=>Chọn loại mì to nhất, thêm 1 sợi dây giày.
+2|Quấn băng dính quanh đầu dây cho cứng, đầu kia buộc chặt.
+3|Con luồn từng ống một. Tay này giữ, tay kia kéo.
+4|Tô màu rồi xâu xen kẽ: đỏ, vàng, đỏ, vàng.
+5|Ngồi cạnh con, đừng để con bỏ mì sống vào miệng.
+5|Chơi xong tháo vòng, cất dây.
+6|Vòng đầu tiên con sẽ tặng ai?
+@37C|Kéo đầu tiên của con
+0|Cho con gần ba tuổi cầm kéo?=>Cho con gần 3 tuổi cầm kéo?
+0|Được, nhưng không phải cây này!
+1|Kéo đầu tiên nên có đầu tròn, lưỡi ngắn, chỉ cắt được giấy.
+2|Loại có lò xo tự bật ra, thì tay con đỡ mỏi.
+3|Bắt đầu bằng dải giấy hẹp, một nhát là đứt.=>Bắt đầu bằng dải giấy hẹp, 1 nhát là đứt.
+3|Con sướng lắm!
+4|Luật chơi: ngồi mới cắt, chỉ cắt giấy.
+4|Tóc và rèm thì không!
+5|Chơi xong, người lớn cất lên cao.
+6|Con bạn từng tự cắt tóc chưa?

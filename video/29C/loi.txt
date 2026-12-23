@@ -1,0 +1,13 @@
+0|Đừng tặng món này|-|14|8|0.05
+0|cho bé hai ba tuổi!|cho bé 2-3 tuổi!|14|8|0.36
+1|Đồ có mảnh nhỏ.|-|10|0|0.12
+1|Đồ có pin cúc áo mở được.|-|10|3|0.36
+2|Hạt nở trong nước.|-|10|0|0.12
+2|Và nam châm nhỏ rời.|-|10|3|0.36
+3|Đồ kêu to không tắt được tiếng thì không nguy hiểm,|-|10|0|0.12
+3|nhưng bố mẹ bé sẽ nhớ bạn mãi!|-|10|3|0.36
+4|Dễ tặng hơn: sách bìa cứng,|-|10|0|0.12
+4|khối xếp cỡ to,|-|10|3|0.12
+4|bút sáp cho tay nhỏ.|-|10|0|0.36
+5|Nhìn độ tuổi ghi trên hộp, trước khi nhìn giá.|-|10|0|0.36
+6|Mẹo hay nhất: nhắn hỏi bố mẹ bé đã có chưa. Không mất vui đâu!|-|8|6|0.9

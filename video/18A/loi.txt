@@ -1,0 +1,11 @@
+0|Càng mắng,|-|14|8|0.05
+0|con càng mút tay nhiều hơn?|-|14|8|0.36
+1|Mút tay, ngậm ti giả, cầm chăn cũ.|-|10|0|0.12
+1|Con làm vậy để tự trấn an, chứ không phải hư.|-|10|3|0.36
+2|Ghi lại con hay cần nhất lúc nào.|-|10|0|0.12
+2|Thường là buồn ngủ, chán, hoặc ở chỗ lạ.|-|10|3|0.36
+3|Bước một, thu hẹp lại: chỉ dùng trên giường.|Bước 1, thu hẹp lại: chỉ dùng trên giường.|10|0|0.12
+3|Bước hai, đưa thứ thay thế: gấu bông, bài hát, cái ôm.|Bước 2, đưa thứ thay thế: gấu bông, bài hát, cái ôm.|10|3|0.36
+4|Chọn lúc yên ổn. Đừng làm khi con vừa đi học, hay nhà vừa có em bé.|-|10|0|0.36
+5|Lo về răng hay hàm thì hỏi nha sĩ, đừng dọa con.|-|10|0|0.36
+6|Nhà bạn đang bỏ thói quen nào?|-|8|6|0.9

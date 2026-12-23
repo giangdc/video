@@ -1,0 +1,11 @@
+0|Cất bộ thẻ học màu đi,|-|14|8|0.05
+0|mở tủ lạnh ra!|-|14|8|0.36
+1|Cà rốt màu cam.|-|10|0|0.12
+1|Dưa chuột màu xanh.|-|10|3|0.12
+1|Cà chua màu đỏ.|-|10|0|0.36
+2|Đặt ba cái bát, mỗi bát một miếng giấy màu.|Đặt 3 cái bát, mỗi bát 1 miếng giấy màu.|10|0|0.12
+2|Con thả đồ đúng màu vào bát.|-|10|3|0.36
+3|Con thả nhầm thì đừng nói: sai rồi.|Con thả nhầm thì đừng nói: “Sai rồi!”|10|0|0.12
+3|Chỉ nói: quả này màu đỏ, bát đỏ ở đây.|Chỉ nói: “Quả này màu đỏ, bát đỏ ở đây.”|10|3|0.36
+4|Mới chơi thì hai màu thôi, quen rồi mới thêm.|Mới chơi thì 2 màu thôi, quen rồi mới thêm.|10|0|0.36
+5|Màu đầu tiên con bạn gọi được là màu gì?|-|8|6|0.9

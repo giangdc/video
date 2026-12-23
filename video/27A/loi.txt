@@ -1,0 +1,12 @@
+0|Ạ đi con! Ạ đi!|“Ạ đi con! Ạ đi!”|14|8|0.05
+0|Và con trốn mất tiêu.|-|14|8|0.36
+1|Vào cửa, mười người lớn cùng nhìn xuống một đứa bé.|Vào cửa, 10 người lớn cùng nhìn xuống 1 đứa bé.|10|0|0.12
+1|Từ tầm mắt con, cảnh đó đáng sợ lắm.|-|10|3|0.36
+2|Tập trước ở nhà với gấu: gõ cửa, chào, đưa quà.|-|10|0|0.36
+3|Cho con chọn kiểu chào: ạ,|-|10|0|0.12
+3|vẫy tay,|-|10|3|0.12
+3|hoặc đập tay.|-|10|0|0.36
+4|Con chưa chịu thì mình chào trước, rồi nói:|-|10|0|0.12
+4|cháu cần chút thời gian ạ.|“Cháu cần chút thời gian ạ.”|10|3|0.36
+5|Và không bắt con phải để ai ôm hôn. Con được nói không.|-|10|0|0.36
+6|Con bạn đội ạ to, hay đội trốn sau chân bố mẹ?|Con bạn đội “ạ to”, hay đội “trốn sau chân bố mẹ”?|8|6|0.9

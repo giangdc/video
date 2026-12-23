@@ -1,0 +1,11 @@
+0|Một, hai, năm, tám!|1, 2, 5, 8!|14|8|0.05
+0|Con bạn cũng đếm thế à?|-|14|8|0.36
+1|Bình thường thôi.|-|10|0|0.12
+1|Đọc số là một chuyện, hiểu số là chuyện khác.|-|10|3|0.36
+2|Thử đếm bậc cầu thang, mỗi bậc một số.|Thử đếm bậc cầu thang, mỗi bậc 1 số.|10|0|0.36
+3|Ăn táo: con có ba miếng, ăn một, còn mấy?|Ăn táo: con có 3 miếng, ăn 1, còn mấy?|10|0|0.12
+3|Đừng vội đáp hộ con.|-|10|3|0.36
+4|Chỉ tay vào từng thứ, chạm một cái, đếm một số.|Chỉ tay vào từng thứ, chạm 1 cái, đếm 1 số.|10|0|0.36
+5|Thử nhờ: lấy cho bố hai cái thìa.|Thử nhờ: “Lấy cho bố 2 cái thìa.”|10|0|0.12
+5|Lấy đúng hai là con hiểu số hai rồi đấy!|Lấy đúng 2 là con hiểu số 2 rồi đấy!|10|3|0.36
+6|Con bạn đếm tới mấy thì bắt đầu sáng tác?|-|8|6|0.9

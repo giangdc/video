@@ -1,0 +1,13 @@
+0|Dừng lại!|-|14|8|0.05
+0|Bóp kem thế này là quá nhiều!|-|14|8|0.36
+1|Với bé dưới ba tuổi, một vệt kem dài là thừa.|Với bé dưới 3 tuổi, 1 vệt kem dài là thừa.|10|0|0.36
+2|Lượng thường được khuyên là một chấm bằng hạt gạo,|Lượng thường được khuyên là 1 chấm bằng hạt gạo,|10|0|0.12
+2|hai lần một ngày.|2 lần 1 ngày.|10|3|0.36
+3|Bàn chải thì chọn đầu nhỏ,|-|10|0|0.12
+3|lông mềm,|-|10|3|0.12
+3|cán to dễ cầm.|-|10|0|0.36
+4|Con chải trước cho vui,|-|10|0|0.12
+4|bố mẹ chải lại cho sạch.|-|10|3|0.36
+5|Lông xòe là thay.|-|10|0|0.12
+5|Răng có đốm lạ thì đi nha sĩ.|-|10|3|0.36
+6|Tối nay bạn thử nhìn lại lượng kem nhé.|-|8|6|0.9

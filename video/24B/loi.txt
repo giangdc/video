@@ -1,0 +1,13 @@
+0|Tùng, tùng, cắc!|-|14|8|0.05
+0|Trống này làm từ hộp sữa đấy!|-|14|8|0.36
+1|Lấy hộp sữa rỗng úp ngược lại, thêm cái thìa gỗ là xong.|-|10|0|0.36
+2|Chai nhựa bỏ ít gạo, vặn chặt, dán băng dính quanh nắp.|-|10|0|0.12
+2|Đó là cái lắc.|-|10|3|0.36
+3|Giơ tay cao là đánh to,|-|10|0|0.12
+3|hạ tay là đánh nhỏ.|-|10|3|0.36
+4|Nắm tay lại là im.|-|10|0|0.12
+4|Dừng lại khó hơn đánh trống nhiều!|-|10|3|0.36
+5|Đi chậm theo nhịp chậm,|-|10|0|0.12
+5|chạy theo nhịp nhanh.|-|10|3|0.36
+6|Kiểm tra nắp chai trước mỗi lần chơi.|-|10|0|0.12
+6|Và chơi trước tám giờ tối thôi, vì tình làng nghĩa xóm!|Và chơi trước 8 giờ tối thôi, vì tình làng nghĩa xóm!|8|6|0.9

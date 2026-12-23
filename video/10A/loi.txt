@@ -1,0 +1,11 @@
+0|Tắt ti vi một cái,|Tắt tivi 1 cái,|14|8|0.05
+0|cả nhà nổ ra chiến tranh!|-|14|8|0.36
+1|CDC khuyên trẻ tuổi này xem không quá một tiếng mỗi ngày, có người lớn ngồi cùng.|CDC khuyên trẻ tuổi này xem không quá 1 tiếng mỗi ngày, có người lớn ngồi cùng.|10|0|0.36
+2|Bắt đầu từ việc dễ nhất:|-|10|0|0.12
+2|tắt lúc ăn cơm và trước giờ ngủ.|-|10|3|0.36
+3|Rồi đổi: xem thêm tí nữa, thành: xem đúng hai tập.|Rồi đổi “xem thêm tí nữa” thành “xem đúng 2 tập”.|10|0|0.12
+3|Con hiểu số tập, chưa hiểu mười phút.|Con hiểu số tập, chưa hiểu 10 phút.|10|3|0.36
+4|Hết hai tập, con là người bấm nút tắt.|Hết 2 tập, con là người bấm nút tắt.|10|0|0.36
+5|Và có sẵn việc tiếp theo:|-|10|0|0.12
+5|tắt ti vi rồi đi cho cá ăn.|tắt tivi rồi đi cho cá ăn.|10|3|0.36
+6|Hôm nào mệt quá mà vượt giờ thì mai làm lại. Nhà nào cũng có hôm như thế.|-|8|6|0.9

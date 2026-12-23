@@ -1,0 +1,11 @@
+0|Bút này chỉ có nước,|-|14|8|0.05
+0|sao lại ra màu?|-|14|8|0.36
+1|Tô vào thì màu hiện.|-|10|0|0.12
+1|Khô thì lại trắng, tô lại từ đầu.|-|10|3|0.36
+2|Không dây màu ra ghế, ra áo, nên hợp mang đi đường, đi ăn quán.|-|10|0|0.36
+3|Kiểm tra bút: nắp và đầu bút có rút ra được không.|-|10|0|0.12
+3|Rút ra được thì không cho con cầm một mình.|-|10|3|0.36
+4|Bút thì chỉ đổ nước sạch, và để khô rồi mới gấp lại.|-|10|0|0.36
+5|Nói thật: không món nào giữ con yên được ba tiếng.|Nói thật: không món nào giữ con yên được 3 tiếng.|10|0|0.12
+5|Mang hai ba món, đổi nhau.|Mang 2-3 món, đổi nhau.|10|3|0.36
+6|Đi đường nhà bạn mang món gì cho con?|-|8|6|0.9

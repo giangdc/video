@@ -1,0 +1,9 @@
+0|Vẽ xấu cũng được!|-|14|8|0.05
+0|Ba tờ giấy này sắp thành một câu chuyện.|3 tờ giấy này sắp thành 1 câu chuyện.|14|8|0.36
+1|Tờ một, con mèo. Tờ hai, quả bóng. Tờ ba, trời mưa.|Tờ 1, con mèo. Tờ 2, quả bóng. Tờ 3, trời mưa.|10|0|0.36
+2|Mình mở đầu: ngày xưa có con mèo.|-|10|0|0.12
+2|Rồi chỉ sang tờ hai, để con kể tiếp.|Rồi chỉ sang tờ 2, để con kể tiếp.|10|3|0.36
+3|Đổi chỗ ba tờ là ra chuyện khác.|Đổi chỗ 3 tờ là ra chuyện khác.|10|0|0.36
+4|Con kể mèo bay lên trời, thì cứ để mèo bay. Đừng sửa!|-|10|0|0.36
+5|Con kẹt thì chỉ cần ba chữ: rồi sao nữa?|Con kẹt thì chỉ cần 3 chữ: “Rồi sao nữa?”|10|0|0.36
+6|Mèo, bóng, trời mưa. Chuyện nhà bạn kết thúc thế nào?|-|8|6|0.9

@@ -1,0 +1,10 @@
+0|Con sắp ba tuổi.|Con sắp 3 tuổi.|14|8|0.05
+0|Năm điều này, con bạn làm được mấy?|5 điều này, con bạn làm được mấy?|14|8|0.36
+1|Một, nói chuyện qua lại được ít nhất hai lượt.|1, nói chuyện qua lại được ít nhất 2 lượt.|10|0|0.36
+2|Hai, biết hỏi: ai, cái gì, ở đâu, tại sao.|2, biết hỏi: ai, cái gì, ở đâu, tại sao.|10|0|0.36
+3|Ba, tự mặc được vài món rộng.|3, tự mặc được vài món rộng.|10|0|0.12
+3|Bốn, dùng được nĩa.|4, dùng được nĩa.|10|3|0.36
+4|Năm, để ý thấy bạn khác, và lại chơi cùng.|5, để ý thấy bạn khác, và lại chơi cùng.|10|0|0.36
+5|Đây là mốc của CDC cho trẻ ba tuổi. Chưa tròn ba thì còn thời gian.|Đây là mốc của CDC cho trẻ 3 tuổi. Chưa tròn 3 thì còn thời gian.|10|0|0.12
+5|Thấy lo thì hỏi bác sĩ nhi sớm.|-|10|3|0.36
+6|Con bạn được mấy trên năm?|Con bạn được mấy trên 5?|8|6|0.9

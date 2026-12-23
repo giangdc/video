@@ -1,0 +1,12 @@
+0|Chạm một cái,|-|14|8|0.05
+0|vi khuẩn chạy hết!|-|14|8|0.36
+1|Đổ nước ra đĩa, rắc tiêu lên,|-|10|0|0.12
+1|bảo con: đây là các bạn vi khuẩn.|bảo con: “Đây là các bạn vi khuẩn.”|10|3|0.36
+2|Con chạm ngón tay vào, tiêu vẫn đứng yên.|-|10|0|0.36
+3|Giờ chấm chút xà phòng, chạm lại.|-|10|0|0.12
+3|Vèo! Tiêu chạy hết ra mép.|-|10|3|0.36
+4|Xà phòng làm thay đổi sức căng mặt nước.|-|10|0|0.12
+4|Nhưng với con thì đó là phép thuật.|-|10|3|0.36
+5|Xong ra bồn xoa xà phòng hai mươi giây, bằng hát hai lần bài mừng sinh nhật.|Xong ra bồn xoa xà phòng 20 giây, bằng hát 2 lần bài mừng sinh nhật.|10|0|0.36
+6|Đừng để tay dính tiêu dụi lên mắt.|-|10|0|0.12
+6|Thử tối nay nhé!|-|8|6|0.9

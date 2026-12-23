@@ -1,0 +1,11 @@
+0|Cho con đổ nước ra khay đi,|-|12|8|0.05
+0|mình nói thật đấy!|-|8|8|0.38
+1|Cần một cái khay, hai cốc nhựa và ít nước.|Cần 1 cái khay, 2 cốc nhựa và ít nước.|10|0|0.32
+2|Bước một, rót từ cốc này sang cốc kia.|Bước 1: rót từ cốc này sang cốc kia.|10|2|0.12
+2|Đổ ra ngoài là chuyện bình thường.|-|10|0|0.32
+3|Bước hai, thấm nước vào bọt biển rồi vắt ra cốc.|Bước 2: thấm nước vào bọt biển rồi vắt ra cốc.|10|2|0.32
+4|Bước ba, con tự lau khay.|Bước 3: con tự lau khay.|8|2|0.12
+4|Đây mới là phần con tự hào nhất.|-|8|3|0.35
+5|Nước ít cũng phải ngồi cạnh con,|-|6|-3|0.08
+5|chơi xong đổ hết nước ngay.|-|6|-3|0.35
+6|Chiều nay thử nhé, nhớ trải khăn dưới sàn.|-|8|4|0.9
